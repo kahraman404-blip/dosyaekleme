@@ -1,0 +1,31 @@
+{
+  "format": "xsromap-navmesh-overlay-v1",
+  "description": "Ornek veri. Koordinatlar Silkroad internal X,Y,Z,Region formatindadir.",
+  "regions": [
+    {
+      "region": 25000,
+      "cells": [
+        {
+          "id": "sample-walkable-1",
+          "walkable": true,
+          "vertices": [
+            [1000, 1000, 0, 25000],
+            [1020, 1000, 0, 25000],
+            [1020, 1020, 0, 25000],
+            [1000, 1020, 0, 25000]
+          ]
+        },
+        {
+          "id": "sample-blocked-1",
+          "walkable": false,
+          "vertices": [
+            [1020, 1000, 0, 25000],
+            [1040, 1000, 0, 25000],
+            [1040, 1020, 0, 25000],
+            [1020, 1020, 0, 25000]
+          ]
+        }
+      ]
+    }
+  ]
+}
