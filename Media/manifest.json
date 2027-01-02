@@ -1,0 +1,31 @@
+{
+  "source": "Media.pk2 extracted text tables + JMXVOBJI1000 object positions",
+  "datasets": {
+    "npcpositions.json": 23448,
+    "teleports.json": 337,
+    "teleportlinks.json": 343,
+    "teleportbuildings.json": 107,
+    "objectpositions.json": 384
+  },
+  "lookups": {
+    "objectNames": 12693,
+    "zoneNames": 4424
+  },
+  "validation": {
+    "npcPositionNames": "not joined: npcpos IDs are not TextData_Object IDs",
+    "teleportBuildingNames": "joined by teleportbuilding object code",
+    "teleportBuildingLinks": 102,
+    "objectStringPositionPolicy": "fills only zero XYZ teleport records when region and object mapping match"
+  },
+  "notes": [
+    "NPC position columns: position ID, region ID, X, Y, Z.",
+    "Teleport columns: group, ID, code, building ID, zone key, region ID, X, Y, Z.",
+    "Teleport building IDs join teleportdata to teleportbuilding.",
+    "TextData_Object names are joined by object code, not numeric ID.",
+    "All JMXVOBJI1000 rows are retained in objectpositions.json.",
+    "JMXVOBJI1000 coordinates are imported only for teleport records whose XYZ is all zero.",
+    "The four generic 6F gate codes use explicit aliases to their numbered JMXVOBJI gate objects.",
+    "Existing non-zero teleport coordinates and directed teleport links are preserved.",
+    "Raw source fields are retained."
+  ]
+}
