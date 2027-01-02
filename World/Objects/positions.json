@@ -1,0 +1,3458 @@
+[
+  {
+    "objectId": "0xffff0076",
+    "region": 32769,
+    "x": 1133.311646,
+    "y": 2.6e-05,
+    "z": -864.053162,
+    "rotation": -1.570796,
+    "name": "GATE_DUNGEON_DH_OUT"
+  },
+  {
+    "objectId": "0xffff0049",
+    "region": 32785,
+    "x": 1133.311646,
+    "y": 2.6e-05,
+    "z": -864.053162,
+    "rotation": -1.570796,
+    "name": "GATE_FORTRESS_DUNGEON_OUT"
+  },
+  {
+    "objectId": "0xffff0043",
+    "region": 32775,
+    "x": 2.480554,
+    "y": 223.809189,
+    "z": 6596.712402,
+    "rotation": -1.570796,
+    "name": "GATE_JINSI_01X01_12"
+  },
+  {
+    "objectId": "0xffff000f",
+    "region": 32774,
+    "x": -10350.695312,
+    "y": -0.149802,
+    "z": 5596.303711,
+    "rotation": -1.570796,
+    "name": "GATE_JINSI_02X01_03"
+  },
+  {
+    "objectId": "0xffff0010",
+    "region": 32774,
+    "x": -13792.421875,
+    "y": -0.149624,
+    "z": 5596.303711,
+    "rotation": -1.570796,
+    "name": "GATE_JINSI_02X01_09"
+  },
+  {
+    "objectId": "0xffff0011",
+    "region": 32774,
+    "x": -3741.247559,
+    "y": 0.020778,
+    "z": 5592.118164,
+    "rotation": -1.570796,
+    "name": "GATE_JINSI_02X02_03"
+  },
+  {
+    "objectId": "0xffff0012",
+    "region": 32774,
+    "x": -6060.442383,
+    "y": 0.021135,
+    "z": 3265.275391,
+    "rotation": -1.570796,
+    "name": "GATE_JINSI_02X02_06"
+  },
+  {
+    "objectId": "0xffff0013",
+    "region": 32774,
+    "x": -8376.333984,
+    "y": 0.020952,
+    "z": 5592.118164,
+    "rotation": -1.570796,
+    "name": "GATE_JINSI_02X02_09"
+  },
+  {
+    "objectId": "0xffff0014",
+    "region": 32774,
+    "x": -6121.329102,
+    "y": 0.021163,
+    "z": 7905.936523,
+    "rotation": -1.570796,
+    "name": "GATE_JINSI_02X02_12-1"
+  },
+  {
+    "objectId": "0xffff0015",
+    "region": 32774,
+    "x": -5992.96582,
+    "y": 0.021161,
+    "z": 7905.936523,
+    "rotation": -1.570796,
+    "name": "GATE_JINSI_02X02_12-2"
+  },
+  {
+    "objectId": "0xffff0016",
+    "region": 32774,
+    "x": 1683.72583,
+    "y": -0.149802,
+    "z": 5659.47168,
+    "rotation": -1.570796,
+    "name": "GATE_JINSI_02X03_03-1"
+  },
+  {
+    "objectId": "0xffff0017",
+    "region": 32774,
+    "x": 1683.72583,
+    "y": -0.149802,
+    "z": 5524.637695,
+    "rotation": -1.570796,
+    "name": "GATE_JINSI_02X03_03-2"
+  },
+  {
+    "objectId": "0xffff0018",
+    "region": 32774,
+    "x": 70.558289,
+    "y": -0.149457,
+    "z": 3950.708496,
+    "rotation": -1.570796,
+    "name": "GATE_JINSI_02X03_06-1"
+  },
+  {
+    "objectId": "0xffff0019",
+    "region": 32774,
+    "x": -64.275696,
+    "y": -0.149457,
+    "z": 3950.708496,
+    "rotation": -1.570796,
+    "name": "GATE_JINSI_02X03_06-2"
+  },
+  {
+    "objectId": "0xffff001a",
+    "region": 32774,
+    "x": -1746.130615,
+    "y": -0.149625,
+    "z": 5596.303711,
+    "rotation": -1.570796,
+    "name": "GATE_JINSI_02X03_09"
+  },
+  {
+    "objectId": "0xffff001b",
+    "region": 32774,
+    "x": 7927.694336,
+    "y": -0.149802,
+    "z": 5596.303711,
+    "rotation": -1.570796,
+    "name": "GATE_JINSI_02X04_03"
+  },
+  {
+    "objectId": "0xffff001c",
+    "region": 32774,
+    "x": 6207.351562,
+    "y": -0.149418,
+    "z": 7369.521484,
+    "rotation": -1.570796,
+    "name": "GATE_JINSI_02X04_12"
+  },
+  {
+    "objectId": "0xffff001d",
+    "region": 32774,
+    "x": 13844.464844,
+    "y": -0.149802,
+    "z": 5596.303711,
+    "rotation": -1.570796,
+    "name": "GATE_JINSI_02X05_03"
+  },
+  {
+    "objectId": "0xffff001e",
+    "region": 32774,
+    "x": 12124.121094,
+    "y": -0.149447,
+    "z": 3911.162598,
+    "rotation": -1.570796,
+    "name": "GATE_JINSI_02X05_06"
+  },
+  {
+    "objectId": "0xffff001f",
+    "region": 32774,
+    "x": 10381.050781,
+    "y": -0.149625,
+    "z": 5596.303711,
+    "rotation": -1.570796,
+    "name": "GATE_JINSI_02X05_09"
+  },
+  {
+    "objectId": "0xffff0020",
+    "region": 32774,
+    "x": 10380.060547,
+    "y": -0.149625,
+    "z": -21.816895,
+    "rotation": -1.570796,
+    "name": "GATE_JINSI_02X06_09"
+  },
+  {
+    "objectId": "0xffff0021",
+    "region": 32774,
+    "x": 12123.130859,
+    "y": -0.149418,
+    "z": 1751.401367,
+    "rotation": -1.570796,
+    "name": "GATE_JINSI_02X06_12"
+  },
+  {
+    "objectId": "0xffff0022",
+    "region": 32774,
+    "x": 7926.705078,
+    "y": -0.149802,
+    "z": -21.816895,
+    "rotation": -1.570796,
+    "name": "GATE_JINSI_02X07_03"
+  },
+  {
+    "objectId": "0xffff0023",
+    "region": 32774,
+    "x": 4463.291992,
+    "y": -0.149625,
+    "z": -21.816895,
+    "rotation": -1.570796,
+    "name": "GATE_JINSI_02X07_09"
+  },
+  {
+    "objectId": "0xffff0024",
+    "region": 32774,
+    "x": 6206.362305,
+    "y": -0.149418,
+    "z": 1751.401367,
+    "rotation": -1.570796,
+    "name": "GATE_JINSI_02X07_12"
+  },
+  {
+    "objectId": "0xffff0025",
+    "region": 32774,
+    "x": 2315.648438,
+    "y": 0.020778,
+    "z": -26.001709,
+    "rotation": -1.570796,
+    "name": "GATE_JINSI_02X08_03"
+  },
+  {
+    "objectId": "0xffff0026",
+    "region": 32774,
+    "x": -2319.4375,
+    "y": 0.020952,
+    "z": -26.001709,
+    "rotation": -1.570796,
+    "name": "GATE_JINSI_02X08_09"
+  },
+  {
+    "objectId": "0xffff0027",
+    "region": 32774,
+    "x": -4340.385742,
+    "y": -0.149802,
+    "z": -21.816895,
+    "rotation": -1.570796,
+    "name": "GATE_JINSI_02X09_03"
+  },
+  {
+    "objectId": "0xffff0028",
+    "region": 32774,
+    "x": -7803.798828,
+    "y": -0.149625,
+    "z": -21.816895,
+    "rotation": -1.570796,
+    "name": "GATE_JINSI_02X09_09"
+  },
+  {
+    "objectId": "0xffff0029",
+    "region": 32774,
+    "x": -10351.714844,
+    "y": -0.149802,
+    "z": -21.816895,
+    "rotation": -1.570796,
+    "name": "GATE_JINSI_02X10_03"
+  },
+  {
+    "objectId": "0xffff002a",
+    "region": 32774,
+    "x": -12072.058594,
+    "y": -0.149447,
+    "z": -1706.95752,
+    "rotation": -1.570796,
+    "name": "GATE_JINSI_02X10_06"
+  },
+  {
+    "objectId": "0xffff002b",
+    "region": 32774,
+    "x": -9752.582031,
+    "y": 0.020778,
+    "z": -5819.771484,
+    "rotation": -1.570796,
+    "name": "GATE_JINSI_02X11_03"
+  },
+  {
+    "objectId": "0xffff002c",
+    "region": 32774,
+    "x": -12071.777344,
+    "y": 0.021162,
+    "z": -3499.834961,
+    "rotation": -1.570796,
+    "name": "GATE_JINSI_02X11_12"
+  },
+  {
+    "objectId": "0xffff002d",
+    "region": 32774,
+    "x": -4339.395508,
+    "y": -0.149802,
+    "z": -5815.586914,
+    "rotation": -1.570796,
+    "name": "GATE_JINSI_02X12_03"
+  },
+  {
+    "objectId": "0xffff002e",
+    "region": 32774,
+    "x": -7802.808594,
+    "y": -0.149625,
+    "z": -5815.586914,
+    "rotation": -1.570796,
+    "name": "GATE_JINSI_02X12_09"
+  },
+  {
+    "objectId": "0xffff002f",
+    "region": 32774,
+    "x": -6133.360352,
+    "y": -0.149417,
+    "z": -4064.667969,
+    "rotation": -1.570796,
+    "name": "GATE_JINSI_02X12_12-1"
+  },
+  {
+    "objectId": "0xffff0030",
+    "region": 32774,
+    "x": -5990.870117,
+    "y": -0.149419,
+    "z": -4064.667969,
+    "rotation": -1.570796,
+    "name": "GATE_JINSI_02X12_12-2"
+  },
+  {
+    "objectId": "0xffff0031",
+    "region": 32774,
+    "x": 1691.856934,
+    "y": -0.149802,
+    "z": -5739.000977,
+    "rotation": -1.570796,
+    "name": "GATE_JINSI_02X13_03-1"
+  },
+  {
+    "objectId": "0xffff0032",
+    "region": 32774,
+    "x": 1691.856934,
+    "y": -0.149802,
+    "z": -5884.171875,
+    "rotation": -1.570796,
+    "name": "GATE_JINSI_02X13_03-2"
+  },
+  {
+    "objectId": "0xffff0033",
+    "region": 32774,
+    "x": 75.33374,
+    "y": -0.149459,
+    "z": -7458.256836,
+    "rotation": -1.570796,
+    "name": "GATE_JINSI_02X13_06-1"
+  },
+  {
+    "objectId": "0xffff0034",
+    "region": 32774,
+    "x": -69.837372,
+    "y": -0.149449,
+    "z": -7458.256836,
+    "rotation": -1.570796,
+    "name": "GATE_JINSI_02X13_06-2"
+  },
+  {
+    "objectId": "0xffff0035",
+    "region": 32774,
+    "x": -1694.567139,
+    "y": -0.149646,
+    "z": -5884.171875,
+    "rotation": -1.570796,
+    "name": "GATE_JINSI_02X13_09-1"
+  },
+  {
+    "objectId": "0xffff0036",
+    "region": 32774,
+    "x": -1694.567139,
+    "y": -0.149585,
+    "z": -5739.000977,
+    "rotation": -1.570796,
+    "name": "GATE_JINSI_02X13_09-2"
+  },
+  {
+    "objectId": "0xffff0037",
+    "region": 32774,
+    "x": -69.837372,
+    "y": -0.149417,
+    "z": -4075.868652,
+    "rotation": -1.570796,
+    "name": "GATE_JINSI_02X13_12-1"
+  },
+  {
+    "objectId": "0xffff0038",
+    "region": 32774,
+    "x": 75.33374,
+    "y": -0.14942,
+    "z": -4075.868652,
+    "rotation": -1.570796,
+    "name": "GATE_JINSI_02X13_12-2"
+  },
+  {
+    "objectId": "0xffff0039",
+    "region": 32774,
+    "x": 7927.692383,
+    "y": -0.149802,
+    "z": -5815.586914,
+    "rotation": -1.570796,
+    "name": "GATE_JINSI_02X14_03"
+  },
+  {
+    "objectId": "0xffff003a",
+    "region": 32774,
+    "x": 4464.279297,
+    "y": -0.149625,
+    "z": -5815.586914,
+    "rotation": -1.570796,
+    "name": "GATE_JINSI_02X14_09"
+  },
+  {
+    "objectId": "0xffff003b",
+    "region": 32774,
+    "x": 14442.611328,
+    "y": 0.020778,
+    "z": -5819.771484,
+    "rotation": -1.570796,
+    "name": "GATE_JINSI_02X15_03"
+  },
+  {
+    "objectId": "0xffff003c",
+    "region": 32774,
+    "x": 9807.525391,
+    "y": 0.020952,
+    "z": -5819.771484,
+    "rotation": -1.570796,
+    "name": "GATE_JINSI_02X15_09"
+  },
+  {
+    "objectId": "0xffff003d",
+    "region": 32774,
+    "x": 19820.839844,
+    "y": -0.149802,
+    "z": -5815.586914,
+    "rotation": -1.570796,
+    "name": "GATE_JINSI_02X16_03"
+  },
+  {
+    "objectId": "0xffff003e",
+    "region": 32774,
+    "x": 16363.548828,
+    "y": -0.149625,
+    "z": -5815.586914,
+    "rotation": -1.570796,
+    "name": "GATE_JINSI_02X16_09"
+  },
+  {
+    "objectId": "0xffff003f",
+    "region": 32774,
+    "x": 16363.552734,
+    "y": -0.149625,
+    "z": 5596.303711,
+    "rotation": -1.570796,
+    "name": "GATE_JINSI_02X20_09"
+  },
+  {
+    "objectId": "0xffff0040",
+    "region": 32774,
+    "x": -16430.695312,
+    "y": -0.149802,
+    "z": -21.816895,
+    "rotation": -1.570796,
+    "name": "GATE_JINSI_02X30_03"
+  },
+  {
+    "objectId": "0xffff0041",
+    "region": 32774,
+    "x": 16362.552734,
+    "y": -0.149625,
+    "z": -21.816895,
+    "rotation": -1.570796,
+    "name": "GATE_JINSI_02X40_09"
+  },
+  {
+    "objectId": "0xffff0042",
+    "region": 32774,
+    "x": -16429.695312,
+    "y": -0.149802,
+    "z": -5815.586914,
+    "rotation": -1.570796,
+    "name": "GATE_JINSI_02X50_03"
+  },
+  {
+    "objectId": "0xffff000a",
+    "region": 32773,
+    "x": 287.45697,
+    "y": 72.577103,
+    "z": 201.387268,
+    "rotation": -1.570796,
+    "name": "GATE_JINSI_03X01"
+  },
+  {
+    "objectId": "0xffff000b",
+    "region": 32773,
+    "x": 19411.558594,
+    "y": 549.780884,
+    "z": 15667.560547,
+    "rotation": 3.141593,
+    "name": "GATE_JINSI_03X02"
+  },
+  {
+    "objectId": "0xffff000c",
+    "region": 32773,
+    "x": 15720.861328,
+    "y": 549.780884,
+    "z": -19219.753906,
+    "rotation": 1.570796,
+    "name": "GATE_JINSI_03X03"
+  },
+  {
+    "objectId": "0xffff000d",
+    "region": 32773,
+    "x": -19367.253906,
+    "y": 584.129883,
+    "z": -16035.861328,
+    "rotation": 0.0,
+    "name": "GATE_JINSI_03X04"
+  },
+  {
+    "objectId": "0xffff000e",
+    "region": 32773,
+    "x": -15574.960938,
+    "y": 549.780945,
+    "z": 20053.457031,
+    "rotation": -1.570796,
+    "name": "GATE_JINSI_03X05"
+  },
+  {
+    "objectId": "0xffff0006",
+    "region": 32772,
+    "x": 18608.023438,
+    "y": -78.544861,
+    "z": 14352.40625,
+    "rotation": 3.141593,
+    "name": "GATE_JINSI_04X02"
+  },
+  {
+    "objectId": "0xffff0007",
+    "region": 32772,
+    "x": 15476.425781,
+    "y": -107.093864,
+    "z": -20120.171875,
+    "rotation": 1.570796,
+    "name": "GATE_JINSI_04X03"
+  },
+  {
+    "objectId": "0xffff0008",
+    "region": 32772,
+    "x": -18188.474609,
+    "y": -106.929863,
+    "z": -14343.527344,
+    "rotation": 0.0,
+    "name": "GATE_JINSI_04X04"
+  },
+  {
+    "objectId": "0xffff0009",
+    "region": 32772,
+    "x": -15056.867188,
+    "y": -78.480873,
+    "z": 20129.173828,
+    "rotation": -1.570796,
+    "name": "GATE_JINSI_04X05"
+  },
+  {
+    "objectId": "0xffff0003",
+    "region": 32771,
+    "x": 1498.257568,
+    "y": 59.471161,
+    "z": 1650.871826,
+    "rotation": -1.570796,
+    "name": "GATE_JINSI_05X01-1"
+  },
+  {
+    "objectId": "0xffff0004",
+    "region": 32771,
+    "x": -1349.003174,
+    "y": 6.717875,
+    "z": 1104.447021,
+    "rotation": -1.570796,
+    "name": "GATE_JINSI_05X01-2"
+  },
+  {
+    "objectId": "0xffff0005",
+    "region": 32771,
+    "x": 1815.149658,
+    "y": 68.063545,
+    "z": -1333.980957,
+    "rotation": -1.570796,
+    "name": "GATE_JINSI_05X01-3"
+  },
+  {
+    "objectId": "0xffff0077",
+    "region": 32770,
+    "x": -40.798439,
+    "y": -49.369823,
+    "z": 4587.046875,
+    "rotation": -1.570796,
+    "name": "GATE_JINSI_06X02_06"
+  },
+  {
+    "objectId": "0xffff0078",
+    "region": 32770,
+    "x": 4584.865234,
+    "y": -49.369816,
+    "z": 38.619308,
+    "rotation": 3.141593,
+    "name": "GATE_JINSI_06X03_09"
+  },
+  {
+    "objectId": "0xffff0001",
+    "region": 32770,
+    "x": 36.440105,
+    "y": -49.369816,
+    "z": -4587.044922,
+    "rotation": 1.570796,
+    "name": "GATE_JINSI_06X04_12"
+  },
+  {
+    "objectId": "0xffff0002",
+    "region": 32770,
+    "x": -4589.224609,
+    "y": -49.369816,
+    "z": -38.618736,
+    "rotation": 0.0,
+    "name": "GATE_JINSI_06X05_03"
+  },
+  {
+    "objectId": "0xffff0044",
+    "region": 32775,
+    "x": 2.472675,
+    "y": 54.866951,
+    "z": -3420.128418,
+    "rotation": -1.570796,
+    "name": "GATE_JINSI_IN"
+  },
+  {
+    "objectId": "0xffff0047",
+    "region": 32784,
+    "x": -4591.961914,
+    "y": 57.956993,
+    "z": -3190.565918,
+    "rotation": -1.570796,
+    "name": "GATE_TEMPLE_MERCHANT_HUNTER_GATE"
+  },
+  {
+    "objectId": "0xffff0048",
+    "region": 32784,
+    "x": 4947.133789,
+    "y": 54.907875,
+    "z": 4149.332031,
+    "rotation": 0.0,
+    "name": "GATE_TEMPLE_THIEF_GATE"
+  },
+  {
+    "objectId": "0x5d559008",
+    "region": 23893,
+    "x": 1324.580688,
+    "y": -433.089752,
+    "z": -334.595459,
+    "rotation": 3.612831,
+    "name": "POS_STRUCTURE_ARABIA_CITY_EAST_01"
+  },
+  {
+    "objectId": "0x5d56800c",
+    "region": 23894,
+    "x": 217.259781,
+    "y": -433.092468,
+    "z": -395.622803,
+    "rotation": 5.85347,
+    "name": "POS_STRUCTURE_ARABIA_CITY_EAST_02"
+  },
+  {
+    "objectId": "0x5d56640c",
+    "region": 23894,
+    "x": 468.087036,
+    "y": -433.122742,
+    "z": 960.523315,
+    "rotation": -1.570796,
+    "name": "POS_STRUCTURE_ARABIA_CITY_EAST_03"
+  },
+  {
+    "objectId": "0x5c56a009",
+    "region": 23638,
+    "x": 276.164215,
+    "y": -433.170105,
+    "z": 1794.205811,
+    "rotation": 4.023185,
+    "name": "POS_STRUCTURE_ARABIA_CITY_EAST_04"
+  },
+  {
+    "objectId": "0x5c55b406",
+    "region": 23637,
+    "x": 1698.987671,
+    "y": -433.139954,
+    "z": 1606.653198,
+    "rotation": 2.181126,
+    "name": "POS_STRUCTURE_ARABIA_CITY_EAST_05"
+  },
+  {
+    "objectId": "0x5c54ac01",
+    "region": 23636,
+    "x": 1212.39856,
+    "y": -320.108063,
+    "z": 1917.626221,
+    "rotation": 2.902861,
+    "name": "POS_STRUCTURE_ARABIA_CITY_MIDDLE_01"
+  },
+  {
+    "objectId": "0x5c537001",
+    "region": 23635,
+    "x": 1432.966064,
+    "y": -320.161255,
+    "z": 1270.955688,
+    "rotation": 1.256637,
+    "name": "POS_STRUCTURE_ARABIA_CITY_MIDDLE_02"
+  },
+  {
+    "objectId": "0x5c53a809",
+    "region": 23635,
+    "x": 675.503906,
+    "y": -320.960693,
+    "z": 1774.522705,
+    "rotation": 0.926562,
+    "name": "POS_STRUCTURE_ARABIA_CITY_MIDDLE_03"
+  },
+  {
+    "objectId": "0x5d530403",
+    "region": 23891,
+    "x": 628.879639,
+    "y": -319.036743,
+    "z": 207.671417,
+    "rotation": -1.570796,
+    "name": "POS_STRUCTURE_ARABIA_CITY_MIDDLE_04"
+  },
+  {
+    "objectId": "0x5e53000f",
+    "region": 24147,
+    "x": 294.586121,
+    "y": -431.006165,
+    "z": 216.338669,
+    "rotation": -2.513274,
+    "name": "POS_STRUCTURE_ARABIA_CITY_NORTH_01"
+  },
+  {
+    "objectId": "0x5e534408",
+    "region": 24147,
+    "x": 539.572754,
+    "y": -430.972931,
+    "z": 672.25354,
+    "rotation": 4.869469,
+    "name": "POS_STRUCTURE_ARABIA_CITY_NORTH_02"
+  },
+  {
+    "objectId": "0x5e535404",
+    "region": 24147,
+    "x": 1910.89209,
+    "y": -431.117401,
+    "z": 782.685852,
+    "rotation": -1.727875,
+    "name": "POS_STRUCTURE_ARABIA_CITY_NORTH_03"
+  },
+  {
+    "objectId": "0x5c545003",
+    "region": 23636,
+    "x": 1525.946899,
+    "y": -430.563599,
+    "z": 899.829468,
+    "rotation": 2.4669,
+    "name": "POS_STRUCTURE_ARABIA_CITY_SOUTH_01"
+  },
+  {
+    "objectId": "0x5b548416",
+    "region": 23380,
+    "x": 520.519043,
+    "y": -433.526733,
+    "z": 1472.281372,
+    "rotation": 1.318223,
+    "name": "POS_STRUCTURE_ARABIA_CITY_SOUTH_02"
+  },
+  {
+    "objectId": "0x5b53940b",
+    "region": 23379,
+    "x": 1830.372681,
+    "y": -433.41214,
+    "z": 1547.706299,
+    "rotation": 1.570796,
+    "name": "POS_STRUCTURE_ARABIA_CITY_SOUTH_03"
+  },
+  {
+    "objectId": "0x5c530806",
+    "region": 23635,
+    "x": 784.560364,
+    "y": -433.545654,
+    "z": 252.546478,
+    "rotation": 1.161832,
+    "name": "POS_STRUCTURE_ARABIA_CITY_SOUTH_05"
+  },
+  {
+    "objectId": "0x5c532403",
+    "region": 23635,
+    "x": 338.334778,
+    "y": -433.519806,
+    "z": 408.783234,
+    "rotation": 2.377654,
+    "name": "POS_STRUCTURE_ARABIA_CITY_SOUTH_06"
+  },
+  {
+    "objectId": "0x5c525001",
+    "region": 23634,
+    "x": 1499.604614,
+    "y": -432.746857,
+    "z": 901.990906,
+    "rotation": 0.572958,
+    "name": "POS_STRUCTURE_ARABIA_CITY_WEST_01"
+  },
+  {
+    "objectId": "0x5c526812",
+    "region": 23634,
+    "x": 889.682495,
+    "y": -433.294098,
+    "z": 1196.257202,
+    "rotation": 1.570796,
+    "name": "POS_STRUCTURE_ARABIA_CITY_WEST_02"
+  },
+  {
+    "objectId": "0x5c52a809",
+    "region": 23634,
+    "x": 671.588623,
+    "y": -432.083435,
+    "z": 1829.469849,
+    "rotation": 0.0,
+    "name": "POS_STRUCTURE_ARABIA_CITY_WEST_03"
+  },
+  {
+    "objectId": "0x5d524803",
+    "region": 23890,
+    "x": 860.936707,
+    "y": -431.760284,
+    "z": 913.192383,
+    "rotation": 5.59328,
+    "name": "POS_STRUCTURE_ARABIA_CITY_WEST_04"
+  },
+  {
+    "objectId": "0x5d52a803",
+    "region": 23890,
+    "x": 755.178894,
+    "y": -432.825989,
+    "z": 1866.115479,
+    "rotation": 5.821639,
+    "name": "POS_STRUCTURE_ARABIA_CITY_WEST_05"
+  },
+  {
+    "objectId": "0x5e521005",
+    "region": 24146,
+    "x": 1454.757446,
+    "y": -432.763062,
+    "z": 182.806503,
+    "rotation": -2.356194,
+    "name": "POS_STRUCTURE_ARABIA_CITY_WEST_06"
+  },
+  {
+    "objectId": "0x5d52b402",
+    "region": 23890,
+    "x": 1601.445557,
+    "y": -432.307007,
+    "z": 1753.498413,
+    "rotation": -2.356194,
+    "name": "POS_STRUCTURE_ARABIA_CITY_WEST_07"
+  },
+  {
+    "objectId": "0x5e521406",
+    "region": 24146,
+    "x": 1714.275146,
+    "y": -432.799805,
+    "z": 198.285019,
+    "rotation": -0.785398,
+    "name": "POS_STRUCTURE_ARABIA_CITY_WEST_08"
+  },
+  {
+    "objectId": "0x7cf71401",
+    "region": 31991,
+    "x": 1789.318726,
+    "y": 53.69342,
+    "z": 199.588074,
+    "rotation": 3.111293,
+    "name": "POS_STRUCTURE_ARABIA_GARDEN_LIGHTBRIDGE_01"
+  },
+  {
+    "objectId": "0x7cf7a001",
+    "region": 31991,
+    "x": 206.010208,
+    "y": 53.679852,
+    "z": 1782.779297,
+    "rotation": 1.601095,
+    "name": "POS_STRUCTURE_ARABIA_GARDEN_LIGHTBRIDGE_02"
+  },
+  {
+    "objectId": "0x7cf74801",
+    "region": 31991,
+    "x": 683.055237,
+    "y": 52.831936,
+    "z": 675.339661,
+    "rotation": 2.35619,
+    "name": "POS_STRUCTURE_ARABIA_GARDEN_LIGHTBRIDGE_03"
+  },
+  {
+    "objectId": "0x7cf75405",
+    "region": 31991,
+    "x": 1797.923584,
+    "y": 4.714966,
+    "z": 946.686646,
+    "rotation": 3.141592,
+    "name": "POS_STRUCTURE_ARABIA_GARDEN_LIGHTWALL_01"
+  },
+  {
+    "objectId": "0x7cf7a803",
+    "region": 31991,
+    "x": 951.701477,
+    "y": 4.267944,
+    "z": 1790.182495,
+    "rotation": 1.570796,
+    "name": "POS_STRUCTURE_ARABIA_GARDEN_LIGHTWALL_02"
+  },
+  {
+    "objectId": "0x7cf76c08",
+    "region": 31991,
+    "x": 1210.339844,
+    "y": 4.11322,
+    "z": 1201.905273,
+    "rotation": 2.356194,
+    "name": "POS_STRUCTURE_ARABIA_GARDEN_LIGHTWALL_03"
+  },
+  {
+    "objectId": "0x59500003",
+    "region": 22864,
+    "x": 197.527512,
+    "y": 4.787541,
+    "z": 244.67395,
+    "rotation": 5.741853,
+    "name": "POS_STRUCTURE_ARABIA_PETRA_EXIT_01"
+  },
+  {
+    "objectId": "0x59500802",
+    "region": 22864,
+    "x": 695.276489,
+    "y": 7.702427,
+    "z": 170.602112,
+    "rotation": 0.206694,
+    "name": "POS_STRUCTURE_ARABIA_PETRA_EXIT_02"
+  },
+  {
+    "objectId": "0x594f3404",
+    "region": 22863,
+    "x": 1758.116821,
+    "y": 5.474725,
+    "z": 591.200806,
+    "rotation": 4.994206,
+    "name": "POS_STRUCTURE_ARABIA_PETRA_EXIT_03"
+  },
+  {
+    "objectId": "0x584f0402",
+    "region": 22607,
+    "x": 571.709656,
+    "y": 8.546329,
+    "z": 1936.083984,
+    "rotation": 5.646151,
+    "name": "POS_STRUCTURE_ARABIA_PETRA_EXIT_04"
+  },
+  {
+    "objectId": "0x584f2001",
+    "region": 22607,
+    "x": 289.180206,
+    "y": 8.556318,
+    "z": 414.794983,
+    "rotation": 1.725402,
+    "name": "POS_STRUCTURE_ARABIA_PETRA_EXIT_05"
+  },
+  {
+    "objectId": "0x574fac01",
+    "region": 22351,
+    "x": 1049.979492,
+    "y": 13.231041,
+    "z": 1790.502319,
+    "rotation": 0.000207,
+    "name": "POS_STRUCTURE_ARABIA_PETRA_EXIT_06"
+  },
+  {
+    "objectId": "0x564e9402",
+    "region": 22094,
+    "x": 1695.004517,
+    "y": 90.885361,
+    "z": 1328.923828,
+    "rotation": 2.7427,
+    "name": "POS_STRUCTURE_ARABIA_PETRA_EXIT_07"
+  },
+  {
+    "objectId": "0x564f8004",
+    "region": 22095,
+    "x": 277.509796,
+    "y": 88.960258,
+    "z": 1327.502563,
+    "rotation": 0.302809,
+    "name": "POS_STRUCTURE_ARABIA_PETRA_EXIT_08"
+  },
+  {
+    "objectId": "0x564eb002",
+    "region": 22094,
+    "x": 1305.499756,
+    "y": 88.409149,
+    "z": 1648.252441,
+    "rotation": 5.137277,
+    "name": "POS_STRUCTURE_ARABIA_PETRA_EXIT_09"
+  },
+  {
+    "objectId": "0x554d7402",
+    "region": 21837,
+    "x": 1878.599121,
+    "y": -70.448624,
+    "z": 1274.162842,
+    "rotation": 5.519177,
+    "name": "POS_STRUCTURE_ARABIA_PETRA_EXIT_10"
+  },
+  {
+    "objectId": "0x554db401",
+    "region": 21837,
+    "x": 1648.751465,
+    "y": -74.277359,
+    "z": 1721.503784,
+    "rotation": 1.57197,
+    "name": "POS_STRUCTURE_ARABIA_PETRA_EXIT_11"
+  },
+  {
+    "objectId": "0x554e6401",
+    "region": 21838,
+    "x": 418.420624,
+    "y": -74.845772,
+    "z": 1070.0448,
+    "rotation": 6.235399,
+    "name": "POS_STRUCTURE_ARABIA_PETRA_EXIT_12"
+  },
+  {
+    "objectId": "0x59500004",
+    "region": 22864,
+    "x": 197.844635,
+    "y": 7.835663,
+    "z": 246.077225,
+    "rotation": 5.742062,
+    "name": "POS_STRUCTURE_ARABIA_PETRA_FIRE_01"
+  },
+  {
+    "objectId": "0x59500803",
+    "region": 22864,
+    "x": 695.932678,
+    "y": 11.090073,
+    "z": 171.676208,
+    "rotation": 0.222817,
+    "name": "POS_STRUCTURE_ARABIA_PETRA_FIRE_02"
+  },
+  {
+    "objectId": "0x594f3405",
+    "region": 22863,
+    "x": 1759.140625,
+    "y": 8.705847,
+    "z": 591.199463,
+    "rotation": 5.009954,
+    "name": "POS_STRUCTURE_ARABIA_PETRA_FIRE_03"
+  },
+  {
+    "objectId": "0x584f0404",
+    "region": 22607,
+    "x": 570.302673,
+    "y": 11.650812,
+    "z": 12.376666,
+    "rotation": 5.678401,
+    "name": "POS_STRUCTURE_ARABIA_PETRA_FIRE_04"
+  },
+  {
+    "objectId": "0x584f2004",
+    "region": 22607,
+    "x": 287.272705,
+    "y": 11.4757,
+    "z": 415.728699,
+    "rotation": 4.866715,
+    "name": "POS_STRUCTURE_ARABIA_PETRA_FIRE_05"
+  },
+  {
+    "objectId": "0x574fac04",
+    "region": 22351,
+    "x": 1051.150513,
+    "y": 19.122259,
+    "z": 1787.876831,
+    "rotation": 0.0,
+    "name": "POS_STRUCTURE_ARABIA_PETRA_FIRE_06"
+  },
+  {
+    "objectId": "0x564e9405",
+    "region": 22094,
+    "x": 1695.036133,
+    "y": 93.866776,
+    "z": 1332.272339,
+    "rotation": 5.885301,
+    "name": "POS_STRUCTURE_ARABIA_PETRA_FIRE_07"
+  },
+  {
+    "objectId": "0x564f8005",
+    "region": 22095,
+    "x": 279.018433,
+    "y": 91.803986,
+    "z": 1324.991333,
+    "rotation": 0.302395,
+    "name": "POS_STRUCTURE_ARABIA_PETRA_FIRE_08"
+  },
+  {
+    "objectId": "0x564eb001",
+    "region": 22094,
+    "x": 1306.615967,
+    "y": 91.479286,
+    "z": 1647.522217,
+    "rotation": 5.137277,
+    "name": "POS_STRUCTURE_ARABIA_PETRA_FIRE_09"
+  },
+  {
+    "objectId": "0x554d7404",
+    "region": 21837,
+    "x": 1876.744751,
+    "y": -67.473175,
+    "z": 1271.869873,
+    "rotation": 5.519247,
+    "name": "POS_STRUCTURE_ARABIA_PETRA_FIRE_10"
+  },
+  {
+    "objectId": "0x554db402",
+    "region": 21837,
+    "x": 1647.827148,
+    "y": -71.283379,
+    "z": 1722.523315,
+    "rotation": 4.707559,
+    "name": "POS_STRUCTURE_ARABIA_PETRA_FIRE_11"
+  },
+  {
+    "objectId": "0x554e6402",
+    "region": 21838,
+    "x": 418.53772,
+    "y": -71.802254,
+    "z": 1065.401733,
+    "rotation": 6.235439,
+    "name": "POS_STRUCTURE_ARABIA_PETRA_FIRE_12"
+  },
+  {
+    "objectId": "0x5750a803",
+    "region": 22352,
+    "x": 795.515869,
+    "y": 84.972092,
+    "z": 1733.519287,
+    "rotation": 1.575635,
+    "name": "POS_STRUCTURE_ARABIA_PETRA_HUDLE_01"
+  },
+  {
+    "objectId": "0x594e6c02",
+    "region": 22862,
+    "x": 1136.694702,
+    "y": 62.750702,
+    "z": 993.940796,
+    "rotation": 1.591553,
+    "name": "POS_STRUCTURE_ARABIA_PETRA_HUDLE_02"
+  },
+  {
+    "objectId": "0x584dac02",
+    "region": 22605,
+    "x": 1149.546875,
+    "y": 46.868118,
+    "z": 1804.50293,
+    "rotation": 3.151267,
+    "name": "POS_STRUCTURE_ARABIA_PETRA_HUDLE_03"
+  },
+  {
+    "objectId": "0x584eac01",
+    "region": 22606,
+    "x": 1256.515869,
+    "y": -38.285824,
+    "z": 1833.290649,
+    "rotation": 5.153197,
+    "name": "POS_STRUCTURE_ARABIA_PETRA_HUDLE_04"
+  },
+  {
+    "objectId": "0x574e8001",
+    "region": 22350,
+    "x": 58.76997,
+    "y": 29.896429,
+    "z": 1545.381226,
+    "rotation": 0.413799,
+    "name": "POS_STRUCTURE_ARABIA_PETRA_HUDLE_05"
+  },
+  {
+    "objectId": "0x57506801",
+    "region": 22352,
+    "x": 942.331055,
+    "y": 106.160294,
+    "z": 1023.566833,
+    "rotation": 0.986764,
+    "name": "POS_STRUCTURE_ARABIA_PETRA_HUDLE_06"
+  },
+  {
+    "objectId": "0x56504c03",
+    "region": 22096,
+    "x": 1096.16687,
+    "y": 94.237015,
+    "z": 929.975586,
+    "rotation": 3.13535,
+    "name": "POS_STRUCTURE_ARABIA_PETRA_HUDLE_07"
+  },
+  {
+    "objectId": "0x564f5001",
+    "region": 22095,
+    "x": 1399.289062,
+    "y": -75.800262,
+    "z": 895.715698,
+    "rotation": 0.0,
+    "name": "POS_STRUCTURE_ARABIA_PETRA_HUDLE_08"
+  },
+  {
+    "objectId": "0x554f6c02",
+    "region": 21839,
+    "x": 1075.32605,
+    "y": 64.865379,
+    "z": 1039.431885,
+    "rotation": 4.671113,
+    "name": "POS_STRUCTURE_ARABIA_PETRA_HUDLE_09"
+  },
+  {
+    "objectId": "0x574d1402",
+    "region": 22349,
+    "x": 1682.418457,
+    "y": 34.340523,
+    "z": 191.765198,
+    "rotation": 5.185021,
+    "name": "POS_STRUCTURE_ARABIA_PETRA_HUDLE_10"
+  },
+  {
+    "objectId": "0x574d0402",
+    "region": 22349,
+    "x": 425.979462,
+    "y": 74.870651,
+    "z": 96.334412,
+    "rotation": 6.108116,
+    "name": "POS_STRUCTURE_ARABIA_PETRA_HUDLE_11"
+  },
+  {
+    "objectId": "0x564d4802",
+    "region": 22093,
+    "x": 804.6828,
+    "y": 72.122192,
+    "z": 704.620544,
+    "rotation": 1.59155,
+    "name": "POS_STRUCTURE_ARABIA_PETRA_HUDLE_12"
+  },
+  {
+    "objectId": "0x554d8401",
+    "region": 21837,
+    "x": 446.336487,
+    "y": 43.824894,
+    "z": 1479.690308,
+    "rotation": 6.219524,
+    "name": "POS_STRUCTURE_ARABIA_PETRA_HUDLE_13"
+  },
+  {
+    "objectId": "0x554f0004",
+    "region": 21839,
+    "x": 281.152557,
+    "y": -36.222557,
+    "z": 129.921249,
+    "rotation": 4.070939,
+    "name": "POS_STRUCTURE_ARABIA_PETRA_HUDLE_14"
+  },
+  {
+    "objectId": "0x544f5002",
+    "region": 21583,
+    "x": 1508.674561,
+    "y": -66.615829,
+    "z": 947.159668,
+    "rotation": 5.614738,
+    "name": "POS_STRUCTURE_ARABIA_PETRA_HUDLE_15"
+  },
+  {
+    "objectId": "0x544e9402",
+    "region": 21582,
+    "x": 1740.27063,
+    "y": -45.916046,
+    "z": 1305.793091,
+    "rotation": 1.209579,
+    "name": "POS_STRUCTURE_ARABIA_PETRA_HUDLE_16"
+  },
+  {
+    "objectId": "0x584f7002",
+    "region": 22607,
+    "x": 1368.781494,
+    "y": 3.175189,
+    "z": 1128.944092,
+    "rotation": 2.47409,
+    "name": "POS_STRUCTURE_ARABIA_PETRA_IN_01"
+  },
+  {
+    "objectId": "0x584f5403",
+    "region": 22607,
+    "x": 1680.279541,
+    "y": 14.266882,
+    "z": 744.435181,
+    "rotation": 1.862117,
+    "name": "POS_STRUCTURE_ARABIA_PETRA_IN_02"
+  },
+  {
+    "objectId": "0x584f8802",
+    "region": 22607,
+    "x": 907.183838,
+    "y": 12.618305,
+    "z": 1283.818848,
+    "rotation": 0.079577,
+    "name": "POS_STRUCTURE_ARABIA_PETRA_IN_03"
+  },
+  {
+    "objectId": "0x574f4006",
+    "region": 22351,
+    "x": 253.561218,
+    "y": 105.648796,
+    "z": 713.183594,
+    "rotation": 5.900974,
+    "name": "POS_STRUCTURE_ARABIA_PETRA_IN_04"
+  },
+  {
+    "objectId": "0x574e5404",
+    "region": 22350,
+    "x": 1688.770508,
+    "y": 107.436691,
+    "z": 736.960083,
+    "rotation": 0.238732,
+    "name": "POS_STRUCTURE_ARABIA_PETRA_IN_05"
+  },
+  {
+    "objectId": "0x574f2804",
+    "region": 22351,
+    "x": 647.752258,
+    "y": 88.412468,
+    "z": 413.067474,
+    "rotation": 5.089525,
+    "name": "POS_STRUCTURE_ARABIA_PETRA_IN_06"
+  },
+  {
+    "objectId": "0x564e2802",
+    "region": 22094,
+    "x": 938.72937,
+    "y": -68.359459,
+    "z": 343.902832,
+    "rotation": 5.518995,
+    "name": "POS_STRUCTURE_ARABIA_PETRA_IN_07"
+  },
+  {
+    "objectId": "0x554eac02",
+    "region": 21838,
+    "x": 1168.831909,
+    "y": -62.024498,
+    "z": 1823.088135,
+    "rotation": 4.914,
+    "name": "POS_STRUCTURE_ARABIA_PETRA_IN_08"
+  },
+  {
+    "objectId": "0x564e2401",
+    "region": 22094,
+    "x": 497.314789,
+    "y": -65.82943,
+    "z": 564.472412,
+    "rotation": 6.236104,
+    "name": "POS_STRUCTURE_ARABIA_PETRA_IN_09"
+  },
+  {
+    "objectId": "0x544db002",
+    "region": 21581,
+    "x": 1504.345459,
+    "y": 4.408457,
+    "z": -52.423828,
+    "rotation": 0.0,
+    "name": "POS_STRUCTURE_ARABIA_PETRA_IN_10"
+  },
+  {
+    "objectId": "0x544da802",
+    "region": 21581,
+    "x": 847.381287,
+    "y": -2.130142,
+    "z": 1686.52478,
+    "rotation": 0.604582,
+    "name": "POS_STRUCTURE_ARABIA_PETRA_IN_11"
+  },
+  {
+    "objectId": "0x544ea004",
+    "region": 21582,
+    "x": 240.155441,
+    "y": 11.154855,
+    "z": 1711.932617,
+    "rotation": 5.677734,
+    "name": "POS_STRUCTURE_ARABIA_PETRA_IN_12"
+  },
+  {
+    "objectId": "0xffff004a",
+    "region": 32786,
+    "x": 1504.269287,
+    "y": 176.974289,
+    "z": -3918.575439,
+    "rotation": 0.0,
+    "name": "POS_STRUCTURE_GOD_BIG_GATE_FLAME_1"
+  },
+  {
+    "objectId": "0xffff004b",
+    "region": 32786,
+    "x": -4315.664062,
+    "y": 176.976181,
+    "z": -7939.395508,
+    "rotation": 6.283185,
+    "name": "POS_STRUCTURE_GOD_BIG_GATE_FLAME_2"
+  },
+  {
+    "objectId": "0xffff004c",
+    "region": 32786,
+    "x": -8060.859375,
+    "y": 176.979294,
+    "z": -1845.059204,
+    "rotation": 0.0,
+    "name": "POS_STRUCTURE_GOD_BIG_GATE_FLAME_3"
+  },
+  {
+    "objectId": "0x7de41001",
+    "region": 32228,
+    "x": 1575.609375,
+    "y": 788.698364,
+    "z": 65.415092,
+    "rotation": 1.584636,
+    "name": "POS_STRUCTURE_GOD_BIG_GATE_TOGUI_1"
+  },
+  {
+    "objectId": "0x7be68002",
+    "region": 31718,
+    "x": 288.4021,
+    "y": 714.631653,
+    "z": 1476.177368,
+    "rotation": 1.650373,
+    "name": "POS_STRUCTURE_GOD_BIG_GATE_TOGUI_2"
+  },
+  {
+    "objectId": "0x7be58805",
+    "region": 31717,
+    "x": -1227.100342,
+    "y": 657.72583,
+    "z": 1318.148926,
+    "rotation": -4.712389,
+    "name": "POS_STRUCTURE_GOD_BIG_GATE_TOGUI_3"
+  },
+  {
+    "objectId": "0xffff004d",
+    "region": 32786,
+    "x": 2244.199951,
+    "y": 78.555016,
+    "z": -4737.901855,
+    "rotation": 3.141593,
+    "name": "POS_STRUCTURE_GOD_SMALL_GATE_FLAME_A_1"
+  },
+  {
+    "objectId": "0xffff004e",
+    "region": 32786,
+    "x": 3032.924072,
+    "y": 78.533424,
+    "z": -4737.74707,
+    "rotation": 0.0,
+    "name": "POS_STRUCTURE_GOD_SMALL_GATE_FLAME_A_2"
+  },
+  {
+    "objectId": "0xffff004f",
+    "region": 32786,
+    "x": 2007.375488,
+    "y": 74.884468,
+    "z": -3471.680664,
+    "rotation": -1.570796,
+    "name": "POS_STRUCTURE_GOD_SMALL_GATE_FLAME_A_3"
+  },
+  {
+    "objectId": "0xffff0050",
+    "region": 32786,
+    "x": 3269.567627,
+    "y": 74.884491,
+    "z": -3471.592529,
+    "rotation": -1.570796,
+    "name": "POS_STRUCTURE_GOD_SMALL_GATE_FLAME_A_4"
+  },
+  {
+    "objectId": "0xffff0051",
+    "region": 32786,
+    "x": -2785.768311,
+    "y": 78.556992,
+    "z": -7119.953613,
+    "rotation": 6.283185,
+    "name": "POS_STRUCTURE_GOD_SMALL_GATE_FLAME_B_1"
+  },
+  {
+    "objectId": "0xffff0052",
+    "region": 32786,
+    "x": -3574.49292,
+    "y": 78.535408,
+    "z": -7120.109375,
+    "rotation": 3.141593,
+    "name": "POS_STRUCTURE_GOD_SMALL_GATE_FLAME_B_2"
+  },
+  {
+    "objectId": "0xffff0053",
+    "region": 32786,
+    "x": -2548.944092,
+    "y": 74.886467,
+    "z": -8386.175781,
+    "rotation": 1.570796,
+    "name": "POS_STRUCTURE_GOD_SMALL_GATE_FLAME_B_3"
+  },
+  {
+    "objectId": "0xffff0054",
+    "region": 32786,
+    "x": -3811.136475,
+    "y": 74.886482,
+    "z": -8386.263672,
+    "rotation": 1.570796,
+    "name": "POS_STRUCTURE_GOD_SMALL_GATE_FLAME_B_4"
+  },
+  {
+    "objectId": "0xffff0055",
+    "region": 32786,
+    "x": -7320.929688,
+    "y": 78.56002,
+    "z": -2664.386963,
+    "rotation": 3.141593,
+    "name": "POS_STRUCTURE_GOD_SMALL_GATE_FLAME_C_1"
+  },
+  {
+    "objectId": "0xffff0056",
+    "region": 32786,
+    "x": -6532.205566,
+    "y": 78.538429,
+    "z": -2664.231689,
+    "rotation": 0.0,
+    "name": "POS_STRUCTURE_GOD_SMALL_GATE_FLAME_C_2"
+  },
+  {
+    "objectId": "0xffff0057",
+    "region": 32786,
+    "x": -7557.753906,
+    "y": 74.889473,
+    "z": -1398.164551,
+    "rotation": -1.570796,
+    "name": "POS_STRUCTURE_GOD_SMALL_GATE_FLAME_C_3"
+  },
+  {
+    "objectId": "0xffff0058",
+    "region": 32786,
+    "x": -6295.562012,
+    "y": 74.889496,
+    "z": -1398.076172,
+    "rotation": -1.570796,
+    "name": "POS_STRUCTURE_GOD_SMALL_GATE_FLAME_C_4"
+  },
+  {
+    "objectId": "0xffff0059",
+    "region": 32786,
+    "x": -309.239868,
+    "y": 71.348991,
+    "z": 3297.62793,
+    "rotation": 6.283185,
+    "name": "POS_STRUCTURE_GOD_SMALL_GATE_FLAME_D_1"
+  },
+  {
+    "objectId": "0xffff005a",
+    "region": 32786,
+    "x": -1097.964478,
+    "y": 71.327408,
+    "z": 3297.472656,
+    "rotation": 3.141593,
+    "name": "POS_STRUCTURE_GOD_SMALL_GATE_FLAME_D_2"
+  },
+  {
+    "objectId": "0xffff005b",
+    "region": 32786,
+    "x": -72.415253,
+    "y": 67.678459,
+    "z": 2031.40625,
+    "rotation": 1.570796,
+    "name": "POS_STRUCTURE_GOD_SMALL_GATE_FLAME_D_3"
+  },
+  {
+    "objectId": "0xffff005c",
+    "region": 32786,
+    "x": -1334.6073,
+    "y": 67.678482,
+    "z": 2031.317871,
+    "rotation": 1.570796,
+    "name": "POS_STRUCTURE_GOD_SMALL_GATE_FLAME_D_4"
+  },
+  {
+    "objectId": "0x7de45001",
+    "region": 32228,
+    "x": 1344.626953,
+    "y": 807.729858,
+    "z": 703.221191,
+    "rotation": 5.499862,
+    "name": "POS_STRUCTURE_GOD_SMALL_GATE_TOGUI_A_1"
+  },
+  {
+    "objectId": "0x7de44001",
+    "region": 32228,
+    "x": 2171.932861,
+    "y": 837.176819,
+    "z": 802.109314,
+    "rotation": 0.628318,
+    "name": "POS_STRUCTURE_GOD_SMALL_GATE_TOGUI_A_2"
+  },
+  {
+    "objectId": "0x7ce48002",
+    "region": 31972,
+    "x": 2187.17334,
+    "y": 785.699951,
+    "z": 1485.977173,
+    "rotation": 2.417781,
+    "name": "POS_STRUCTURE_GOD_SMALL_GATE_TOGUI_A_3"
+  },
+  {
+    "objectId": "0x7ce48c03",
+    "region": 31972,
+    "x": -661.026123,
+    "y": 791.66571,
+    "z": 1484.861572,
+    "rotation": 3.926991,
+    "name": "POS_STRUCTURE_GOD_SMALL_GATE_TOGUI_A_4"
+  },
+  {
+    "objectId": "0x7ce51402",
+    "region": 31973,
+    "x": -0.213257,
+    "y": 720.961914,
+    "z": 140.810242,
+    "rotation": -0.785398,
+    "name": "POS_STRUCTURE_GOD_SMALL_GATE_TOGUI_B_1"
+  },
+  {
+    "objectId": "0x7ce50c03",
+    "region": 31973,
+    "x": 966.192993,
+    "y": 656.136169,
+    "z": 38.090916,
+    "rotation": -5.969027,
+    "name": "POS_STRUCTURE_GOD_SMALL_GATE_TOGUI_B_2"
+  },
+  {
+    "objectId": "0x7be54801",
+    "region": 31717,
+    "x": 871.333679,
+    "y": 687.781189,
+    "z": 868.627869,
+    "rotation": -3.926991,
+    "name": "POS_STRUCTURE_GOD_SMALL_GATE_TOGUI_B_3"
+  },
+  {
+    "objectId": "0x7be55406",
+    "region": 31717,
+    "x": -38.716431,
+    "y": 721.613892,
+    "z": 901.861938,
+    "rotation": -2.356194,
+    "name": "POS_STRUCTURE_GOD_SMALL_GATE_TOGUI_B_4"
+  },
+  {
+    "objectId": "0x7be34801",
+    "region": 31715,
+    "x": 709.33075,
+    "y": 797.124268,
+    "z": 726.133301,
+    "rotation": 2.827433,
+    "name": "POS_STRUCTURE_GOD_SMALL_GATE_TOGUI_C_1"
+  },
+  {
+    "objectId": "0x7be23402",
+    "region": 31714,
+    "x": 1843.577881,
+    "y": 794.74646,
+    "z": 496.855621,
+    "rotation": 4.24115,
+    "name": "POS_STRUCTURE_GOD_SMALL_GATE_TOGUI_C_2"
+  },
+  {
+    "objectId": "0x7ae38002",
+    "region": 31459,
+    "x": 1955.782837,
+    "y": 799.369507,
+    "z": 1478.473022,
+    "rotation": 5.497788,
+    "name": "POS_STRUCTURE_GOD_SMALL_GATE_TOGUI_C_3"
+  },
+  {
+    "objectId": "0x7ae38801",
+    "region": 31459,
+    "x": 845.232971,
+    "y": 798.207214,
+    "z": 1565.282959,
+    "rotation": 7.068585,
+    "name": "POS_STRUCTURE_GOD_SMALL_GATE_TOGUI_C_4"
+  },
+  {
+    "objectId": "0xffff0067",
+    "region": 32790,
+    "x": 481.904968,
+    "y": 1.10674,
+    "z": -861.884949,
+    "rotation": -0.523599,
+    "name": "POS_STRUCTURE_JUPITER_HIDE_E1"
+  },
+  {
+    "objectId": "0xffff005d",
+    "region": 32790,
+    "x": -1949.471436,
+    "y": 1.10668,
+    "z": 15.15436,
+    "rotation": 2.617994,
+    "name": "POS_STRUCTURE_JUPITER_HIDE_E10"
+  },
+  {
+    "objectId": "0xffff005e",
+    "region": 32790,
+    "x": -2429.169434,
+    "y": 1.10668,
+    "z": 849.127625,
+    "rotation": 1.570796,
+    "name": "POS_STRUCTURE_JUPITER_HIDE_E11"
+  },
+  {
+    "objectId": "0xffff005f",
+    "region": 32790,
+    "x": -1946.7771,
+    "y": 1.10668,
+    "z": 1681.544312,
+    "rotation": 0.523599,
+    "name": "POS_STRUCTURE_JUPITER_HIDE_E12"
+  },
+  {
+    "objectId": "0xffff0060",
+    "region": 32790,
+    "x": -984.686035,
+    "y": 1.106681,
+    "z": 1679.989136,
+    "rotation": -0.523599,
+    "name": "POS_STRUCTURE_JUPITER_HIDE_E13"
+  },
+  {
+    "objectId": "0xffff0061",
+    "region": 32790,
+    "x": -504.805725,
+    "y": 1.106602,
+    "z": 845.438599,
+    "rotation": -1.570796,
+    "name": "POS_STRUCTURE_JUPITER_HIDE_E14"
+  },
+  {
+    "objectId": "0xffff0062",
+    "region": 32790,
+    "x": -973.574097,
+    "y": 1.106646,
+    "z": 562.527405,
+    "rotation": -0.523599,
+    "name": "POS_STRUCTURE_JUPITER_HIDE_E15"
+  },
+  {
+    "objectId": "0xffff0063",
+    "region": 32790,
+    "x": -223.906555,
+    "y": 1.106858,
+    "z": 129.347855,
+    "rotation": -0.523599,
+    "name": "POS_STRUCTURE_JUPITER_HIDE_E16"
+  },
+  {
+    "objectId": "0xffff0064",
+    "region": 32790,
+    "x": 505.453125,
+    "y": 1.106728,
+    "z": 848.295166,
+    "rotation": 4.712389,
+    "name": "POS_STRUCTURE_JUPITER_HIDE_E17"
+  },
+  {
+    "objectId": "0xffff0065",
+    "region": 32790,
+    "x": 987.845581,
+    "y": 1.106728,
+    "z": 1680.712891,
+    "rotation": 3.665191,
+    "name": "POS_STRUCTURE_JUPITER_HIDE_E18"
+  },
+  {
+    "objectId": "0xffff0066",
+    "region": 32790,
+    "x": 1949.936523,
+    "y": 1.106728,
+    "z": 1679.157104,
+    "rotation": 2.617994,
+    "name": "POS_STRUCTURE_JUPITER_HIDE_E19"
+  },
+  {
+    "objectId": "0xffff006d",
+    "region": 32790,
+    "x": 961.604004,
+    "y": 1.10674,
+    "z": -1695.853638,
+    "rotation": -1.570796,
+    "name": "POS_STRUCTURE_JUPITER_HIDE_E2"
+  },
+  {
+    "objectId": "0xffff0068",
+    "region": 32790,
+    "x": 2429.634766,
+    "y": 1.106728,
+    "z": 845.184143,
+    "rotation": 1.570796,
+    "name": "POS_STRUCTURE_JUPITER_HIDE_E20"
+  },
+  {
+    "objectId": "0xffff0069",
+    "region": 32790,
+    "x": 1947.240234,
+    "y": 1.106728,
+    "z": 12.76713,
+    "rotation": 0.523599,
+    "name": "POS_STRUCTURE_JUPITER_HIDE_E21"
+  },
+  {
+    "objectId": "0xffff006a",
+    "region": 32790,
+    "x": 984.559875,
+    "y": 1.10665,
+    "z": 14.454198,
+    "rotation": -0.523599,
+    "name": "POS_STRUCTURE_JUPITER_HIDE_E22"
+  },
+  {
+    "objectId": "0xffff006b",
+    "region": 32790,
+    "x": 973.935669,
+    "y": 1.106702,
+    "z": 561.875,
+    "rotation": 0.523599,
+    "name": "POS_STRUCTURE_JUPITER_HIDE_E23"
+  },
+  {
+    "objectId": "0xffff006c",
+    "region": 32790,
+    "x": 221.845978,
+    "y": 1.106857,
+    "z": 128.014694,
+    "rotation": 0.523599,
+    "name": "POS_STRUCTURE_JUPITER_HIDE_E25"
+  },
+  {
+    "objectId": "0xffff006e",
+    "region": 32790,
+    "x": 479.210754,
+    "y": 1.107141,
+    "z": -2528.275391,
+    "rotation": 3.665191,
+    "name": "POS_STRUCTURE_JUPITER_HIDE_E3"
+  },
+  {
+    "objectId": "0xffff006f",
+    "region": 32790,
+    "x": -482.880554,
+    "y": 1.10674,
+    "z": -2526.719971,
+    "rotation": 2.617994,
+    "name": "POS_STRUCTURE_JUPITER_HIDE_E4"
+  },
+  {
+    "objectId": "0xffff0070",
+    "region": 32790,
+    "x": -962.579346,
+    "y": 1.10674,
+    "z": -1692.746338,
+    "rotation": 1.570796,
+    "name": "POS_STRUCTURE_JUPITER_HIDE_E5"
+  },
+  {
+    "objectId": "0xffff0071",
+    "region": 32790,
+    "x": -480.186401,
+    "y": 1.10674,
+    "z": -860.328247,
+    "rotation": 0.523599,
+    "name": "POS_STRUCTURE_JUPITER_HIDE_E6"
+  },
+  {
+    "objectId": "0xffff0072",
+    "region": 32790,
+    "x": -0.383957,
+    "y": 1.106709,
+    "z": -1124.392334,
+    "rotation": -1.570796,
+    "name": "POS_STRUCTURE_JUPITER_HIDE_E7"
+  },
+  {
+    "objectId": "0xffff0073",
+    "region": 32790,
+    "x": -0.073452,
+    "y": 1.106856,
+    "z": -259.346802,
+    "rotation": -1.570796,
+    "name": "POS_STRUCTURE_JUPITER_HIDE_E8"
+  },
+  {
+    "objectId": "0xffff0074",
+    "region": 32790,
+    "x": -987.380615,
+    "y": 1.10668,
+    "z": 13.598768,
+    "rotation": 3.665191,
+    "name": "POS_STRUCTURE_JUPITER_HIDE_E9"
+  },
+  {
+    "objectId": "0x7cec6803",
+    "region": 31980,
+    "x": 912.010498,
+    "y": 975.61908,
+    "z": 1041.464966,
+    "rotation": 3.141593,
+    "name": "POS_STRUCTURE_JUPITER_PIETY_E11"
+  },
+  {
+    "objectId": "0x7cec2801",
+    "region": 31980,
+    "x": 909.250793,
+    "y": 1117.544434,
+    "z": 518.60144,
+    "rotation": -3.141593,
+    "name": "POS_STRUCTURE_JUPITER_PIETY_E12"
+  },
+  {
+    "objectId": "0x434e7003",
+    "region": 17230,
+    "x": 1594.325195,
+    "y": 1381.463257,
+    "z": 1026.353394,
+    "rotation": 0.0,
+    "name": "STRUCTURE_POS_BJ_BARRICADE_02"
+  },
+  {
+    "objectId": "0x434f4404",
+    "region": 17231,
+    "x": 603.404297,
+    "y": 1377.414551,
+    "z": 827.568848,
+    "rotation": 0.0,
+    "name": "STRUCTURE_POS_BJ_BARRICADE_03"
+  },
+  {
+    "objectId": "0x434f7002",
+    "region": 17231,
+    "x": 1555.943359,
+    "y": 1377.182251,
+    "z": 1020.545349,
+    "rotation": 0.0,
+    "name": "STRUCTURE_POS_BJ_BARRICADE_05"
+  },
+  {
+    "objectId": "0x444e7002",
+    "region": 17486,
+    "x": 1583.226318,
+    "y": 1377.311157,
+    "z": 1042.010498,
+    "rotation": 0.0,
+    "name": "STRUCTURE_POS_BJ_BARRICADE_12"
+  },
+  {
+    "objectId": "0x444f6402",
+    "region": 17487,
+    "x": 602.096985,
+    "y": 1377.246826,
+    "z": 1235.141846,
+    "rotation": 0.0,
+    "name": "STRUCTURE_POS_BJ_BARRICADE_14"
+  },
+  {
+    "objectId": "0x444f7002",
+    "region": 17487,
+    "x": 1556.966919,
+    "y": 1378.901123,
+    "z": 1040.373535,
+    "rotation": 0.0,
+    "name": "STRUCTURE_POS_BJ_BARRICADE_16"
+  },
+  {
+    "objectId": "0x444e0402",
+    "region": 17486,
+    "x": 535.80249,
+    "y": 1378.604004,
+    "z": 96.049133,
+    "rotation": 4.706147,
+    "name": "STRUCTURE_POS_BJ_GATE_01"
+  },
+  {
+    "objectId": "0x44500801",
+    "region": 17488,
+    "x": 702.296204,
+    "y": 1377.790161,
+    "z": 45.240021,
+    "rotation": 1.570796,
+    "name": "STRUCTURE_POS_BJ_GATE_02"
+  },
+  {
+    "objectId": "0x464d2802",
+    "region": 17997,
+    "x": 748.859375,
+    "y": 932.791504,
+    "z": 402.525574,
+    "rotation": 1.575634,
+    "name": "STRUCTURE_POS_BJ_HEADQUARTERS_01"
+  },
+  {
+    "objectId": "0x464d5001",
+    "region": 17997,
+    "x": 1380.708008,
+    "y": 932.529053,
+    "z": 798.252075,
+    "rotation": 1.575635,
+    "name": "STRUCTURE_POS_BJ_HEADQUARTERS_02"
+  },
+  {
+    "objectId": "0x464e2402",
+    "region": 17998,
+    "x": 434.434845,
+    "y": 866.894531,
+    "z": 320.857361,
+    "rotation": 1.575635,
+    "name": "STRUCTURE_POS_BJ_HEADQUARTERS_03"
+  },
+  {
+    "objectId": "0x464e4c01",
+    "region": 17998,
+    "x": 1267.212769,
+    "y": 859.608276,
+    "z": 791.659302,
+    "rotation": 1.559719,
+    "name": "STRUCTURE_POS_BJ_HEADQUARTERS_04"
+  },
+  {
+    "objectId": "0x464f2801",
+    "region": 17999,
+    "x": 746.892578,
+    "y": 677.637695,
+    "z": 487.131012,
+    "rotation": 1.559719,
+    "name": "STRUCTURE_POS_BJ_HEADQUARTERS_05"
+  },
+  {
+    "objectId": "0x46504401",
+    "region": 18000,
+    "x": 326.394409,
+    "y": 644.242676,
+    "z": 812.173706,
+    "rotation": 1.575634,
+    "name": "STRUCTURE_POS_BJ_HEADQUARTERS_06"
+  },
+  {
+    "objectId": "0x46502801",
+    "region": 18000,
+    "x": 790.405823,
+    "y": 667.214355,
+    "z": 357.268127,
+    "rotation": 1.575634,
+    "name": "STRUCTURE_POS_BJ_HEADQUARTERS_07"
+  },
+  {
+    "objectId": "0x46505001",
+    "region": 18000,
+    "x": 1400.186401,
+    "y": 691.032959,
+    "z": 870.650757,
+    "rotation": 1.559719,
+    "name": "STRUCTURE_POS_BJ_HEADQUARTERS_08"
+  },
+  {
+    "objectId": "0x63ecac01",
+    "region": 25580,
+    "x": 960.188477,
+    "y": 0.0,
+    "z": 1660.067261,
+    "rotation": 0.0,
+    "name": "STRUCTURE_POS_COLOSSEUM_SAFEZONE_01"
+  },
+  {
+    "objectId": "0x63ec9001",
+    "region": 25580,
+    "x": 1452.748047,
+    "y": -1.5e-05,
+    "z": 1453.025635,
+    "rotation": 5.497785,
+    "name": "STRUCTURE_POS_COLOSSEUM_SAFEZONE_02"
+  },
+  {
+    "objectId": "0x63ec5403",
+    "region": 25580,
+    "x": 1659.818359,
+    "y": 0.0,
+    "z": 959.84021,
+    "rotation": 4.712388,
+    "name": "STRUCTURE_POS_COLOSSEUM_SAFEZONE_03"
+  },
+  {
+    "objectId": "0x63ec3001",
+    "region": 25580,
+    "x": 1453.521118,
+    "y": -6.1e-05,
+    "z": 466.565735,
+    "rotation": 3.92699,
+    "name": "STRUCTURE_POS_COLOSSEUM_SAFEZONE_04"
+  },
+  {
+    "objectId": "0x63ec0802",
+    "region": 25580,
+    "x": 959.931458,
+    "y": 0.0,
+    "z": 260.081879,
+    "rotation": 3.141592,
+    "name": "STRUCTURE_POS_COLOSSEUM_SAFEZONE_05"
+  },
+  {
+    "objectId": "0x63ec2403",
+    "region": 25580,
+    "x": 467.412933,
+    "y": 1.5e-05,
+    "z": 467.749176,
+    "rotation": 2.356194,
+    "name": "STRUCTURE_POS_COLOSSEUM_SAFEZONE_06"
+  },
+  {
+    "objectId": "0x63ec4002",
+    "region": 25580,
+    "x": 260.119171,
+    "y": 0.0,
+    "z": 959.980225,
+    "rotation": 1.570796,
+    "name": "STRUCTURE_POS_COLOSSEUM_SAFEZONE_07"
+  },
+  {
+    "objectId": "0x63ec8405",
+    "region": 25580,
+    "x": 466.826996,
+    "y": 0.0,
+    "z": 1453.541382,
+    "rotation": 0.785398,
+    "name": "STRUCTURE_POS_COLOSSEUM_SAFEZONE_08"
+  },
+  {
+    "objectId": "0x63ec5003",
+    "region": 25580,
+    "x": 1460.039795,
+    "y": -3.1e-05,
+    "z": 959.521301,
+    "rotation": 4.712388,
+    "name": "STRUCTURE_POS_COLOSSEUM_SAFEZONE_09"
+  },
+  {
+    "objectId": "0x63ec6403",
+    "region": 25580,
+    "x": 460.310669,
+    "y": 0.0,
+    "z": 960.231689,
+    "rotation": 1.570796,
+    "name": "STRUCTURE_POS_COLOSSEUM_SAFEZONE_10"
+  },
+  {
+    "objectId": "0x3c5d4403",
+    "region": 15453,
+    "x": 387.828613,
+    "y": -1.424048,
+    "z": 731.998413,
+    "rotation": 0.0,
+    "name": "STRUCTURE_POS_CT_DEFENSIVE_09"
+  },
+  {
+    "objectId": "0x3c5d4c02",
+    "region": 15453,
+    "x": 989.998474,
+    "y": -1.200722,
+    "z": 731.787231,
+    "rotation": 0.0,
+    "name": "STRUCTURE_POS_CT_DEFENSIVE_10"
+  },
+  {
+    "objectId": "0x3c5e2c01",
+    "region": 15454,
+    "x": 1012.877258,
+    "y": 27.135939,
+    "z": 411.897552,
+    "rotation": 0.0,
+    "name": "STRUCTURE_POS_CT_DEFENSIVE_11"
+  },
+  {
+    "objectId": "0x3c5e5003",
+    "region": 15454,
+    "x": 1549.071411,
+    "y": 27.037386,
+    "z": 892.012817,
+    "rotation": 0.003436,
+    "name": "STRUCTURE_POS_CT_DEFENSIVE_12"
+  },
+  {
+    "objectId": "0x3d5d5002",
+    "region": 15709,
+    "x": 1352.716064,
+    "y": -0.727475,
+    "z": 672.41687,
+    "rotation": 0.0,
+    "name": "STRUCTURE_POS_CT_DEFENSIVE_13"
+  },
+  {
+    "objectId": "0x3d5e4002",
+    "region": 15710,
+    "x": 167.611969,
+    "y": -1.131264,
+    "z": 672.283691,
+    "rotation": 0.0,
+    "name": "STRUCTURE_POS_CT_DEFENSIVE_14"
+  },
+  {
+    "objectId": "0x3d5d9006",
+    "region": 15709,
+    "x": 1352.419189,
+    "y": -0.617501,
+    "z": 1411.223389,
+    "rotation": 0.0,
+    "name": "STRUCTURE_POS_CT_DEFENSIVE_15"
+  },
+  {
+    "objectId": "0x3d5e8009",
+    "region": 15710,
+    "x": 166.57666,
+    "y": -0.616995,
+    "z": 1410.203491,
+    "rotation": 0.0,
+    "name": "STRUCTURE_POS_CT_DEFENSIVE_16"
+  },
+  {
+    "objectId": "0x3e5d6402",
+    "region": 15965,
+    "x": 332.918121,
+    "y": 47.015537,
+    "z": 1042.355225,
+    "rotation": 0.0,
+    "name": "STRUCTURE_POS_CT_DEFENSIVE_17"
+  },
+  {
+    "objectId": "0x3e5d8801",
+    "region": 15965,
+    "x": 745.856079,
+    "y": 46.660664,
+    "z": 1484.546753,
+    "rotation": 0.0,
+    "name": "STRUCTURE_POS_CT_DEFENSIVE_18"
+  },
+  {
+    "objectId": "0x3e5e6c02",
+    "region": 15966,
+    "x": 1073.312134,
+    "y": -1.793863,
+    "z": 1188.750122,
+    "rotation": 0.0,
+    "name": "STRUCTURE_POS_CT_DEFENSIVE_19"
+  },
+  {
+    "objectId": "0x3e5e7005",
+    "region": 15966,
+    "x": 1568.693481,
+    "y": -0.560505,
+    "z": 1191.290894,
+    "rotation": 0.0,
+    "name": "STRUCTURE_POS_CT_DEFENSIVE_20"
+  },
+  {
+    "objectId": "0x3c5e4c01",
+    "region": 15454,
+    "x": 1268.200806,
+    "y": 26.831322,
+    "z": 659.035889,
+    "rotation": 3.14503,
+    "name": "STRUCTURE_POS_CT_FORT_STONE_01"
+  },
+  {
+    "objectId": "0x3c5d4801",
+    "region": 15453,
+    "x": 674.885254,
+    "y": -1e-06,
+    "z": 745.15094,
+    "rotation": 0.0,
+    "name": "STRUCTURE_POS_CT_GUARD_TOWER_01"
+  },
+  {
+    "objectId": "0x3e5d8403",
+    "region": 15965,
+    "x": 518.762085,
+    "y": 46.692741,
+    "z": 1283.54834,
+    "rotation": 0.0,
+    "name": "STRUCTURE_POS_CT_GUARD_TOWER_02"
+  },
+  {
+    "objectId": "0x3e5e7004",
+    "region": 15966,
+    "x": 1321.515869,
+    "y": 0.0,
+    "z": 1180.352539,
+    "rotation": 0.0,
+    "name": "STRUCTURE_POS_CT_GUARD_TOWER_03"
+  },
+  {
+    "objectId": "0x3c5b3402",
+    "region": 15451,
+    "x": 1654.047852,
+    "y": 152.394028,
+    "z": 525.164795,
+    "rotation": 3.141593,
+    "name": "STRUCTURE_POS_CT_HEADQUARTERS_01"
+  },
+  {
+    "objectId": "0x3c5b9002",
+    "region": 15451,
+    "x": 1384.324951,
+    "y": 53.325043,
+    "z": 1439.079468,
+    "rotation": 3.141593,
+    "name": "STRUCTURE_POS_CT_HEADQUARTERS_02"
+  },
+  {
+    "objectId": "0x3d5b2c02",
+    "region": 15707,
+    "x": 1036.417725,
+    "y": 81.759422,
+    "z": 433.39032,
+    "rotation": 3.141593,
+    "name": "STRUCTURE_POS_CT_HEADQUARTERS_03"
+  },
+  {
+    "objectId": "0x3d5b9001",
+    "region": 15707,
+    "x": 1394.636597,
+    "y": 11.491699,
+    "z": 1553.37207,
+    "rotation": 3.141593,
+    "name": "STRUCTURE_POS_CT_HEADQUARTERS_04"
+  },
+  {
+    "objectId": "0x3e5b2c02",
+    "region": 15963,
+    "x": 1044.007568,
+    "y": 8.004417,
+    "z": 578.416443,
+    "rotation": 3.141593,
+    "name": "STRUCTURE_POS_CT_HEADQUARTERS_05"
+  },
+  {
+    "objectId": "0x3e5b8c01",
+    "region": 15963,
+    "x": 1275.352905,
+    "y": 6.921306,
+    "z": 1498.441528,
+    "rotation": 3.141593,
+    "name": "STRUCTURE_POS_CT_HEADQUARTERS_06"
+  },
+  {
+    "objectId": "0x3f5b2c01",
+    "region": 16219,
+    "x": 1253.383911,
+    "y": 17.787304,
+    "z": 368.834015,
+    "rotation": 3.141593,
+    "name": "STRUCTURE_POS_CT_HEADQUARTERS_07"
+  },
+  {
+    "objectId": "0x3f5b6802",
+    "region": 16219,
+    "x": 776.622986,
+    "y": 73.904404,
+    "z": 1186.685913,
+    "rotation": 3.141593,
+    "name": "STRUCTURE_POS_CT_HEADQUARTERS_08"
+  },
+  {
+    "objectId": "0x63f07401",
+    "region": 25584,
+    "x": 1633.070801,
+    "y": 595.0,
+    "z": 1261.853638,
+    "rotation": 0.0,
+    "name": "STRUCTURE_POS_DESERT_SAFEZONE_01"
+  },
+  {
+    "objectId": "0x63f16001",
+    "region": 25585,
+    "x": 39.188866,
+    "y": 595.0,
+    "z": 1173.623169,
+    "rotation": 0.0,
+    "name": "STRUCTURE_POS_DESERT_SAFEZONE_02"
+  },
+  {
+    "objectId": "0x63f14001",
+    "region": 25585,
+    "x": 278.006714,
+    "y": 595.0,
+    "z": 935.624084,
+    "rotation": 0.0,
+    "name": "STRUCTURE_POS_DESERT_SAFEZONE_03"
+  },
+  {
+    "objectId": "0x63f12403",
+    "region": 25585,
+    "x": 366.057678,
+    "y": 595.0,
+    "z": 609.830383,
+    "rotation": 0.0,
+    "name": "STRUCTURE_POS_DESERT_SAFEZONE_04"
+  },
+  {
+    "objectId": "0x63f10001",
+    "region": 25585,
+    "x": 277.228912,
+    "y": 595.0,
+    "z": 282.132416,
+    "rotation": 0.0,
+    "name": "STRUCTURE_POS_DESERT_SAFEZONE_05"
+  },
+  {
+    "objectId": "0x63f10002",
+    "region": 25585,
+    "x": 39.080269,
+    "y": 595.0,
+    "z": 44.488846,
+    "rotation": 0.0,
+    "name": "STRUCTURE_POS_DESERT_SAFEZONE_06"
+  },
+  {
+    "objectId": "0x62f0b402",
+    "region": 25328,
+    "x": 1632.454102,
+    "y": 595.0,
+    "z": 1876.706787,
+    "rotation": 0.0,
+    "name": "STRUCTURE_POS_DESERT_SAFEZONE_07"
+  },
+  {
+    "objectId": "0x63f01001",
+    "region": 25584,
+    "x": 1306.819946,
+    "y": 595.0,
+    "z": 44.261696,
+    "rotation": 0.0,
+    "name": "STRUCTURE_POS_DESERT_SAFEZONE_08"
+  },
+  {
+    "objectId": "0x63f00c02",
+    "region": 25584,
+    "x": 1068.745117,
+    "y": 595.0,
+    "z": 282.317963,
+    "rotation": 0.0,
+    "name": "STRUCTURE_POS_DESERT_SAFEZONE_09"
+  },
+  {
+    "objectId": "0x63f02c01",
+    "region": 25584,
+    "x": 980.675842,
+    "y": 595.0,
+    "z": 609.49176,
+    "rotation": 0.0,
+    "name": "STRUCTURE_POS_DESERT_SAFEZONE_10"
+  },
+  {
+    "objectId": "0x63f04c02",
+    "region": 25584,
+    "x": 1067.395996,
+    "y": 595.0,
+    "z": 934.842346,
+    "rotation": 0.0,
+    "name": "STRUCTURE_POS_DESERT_SAFEZONE_11"
+  },
+  {
+    "objectId": "0x63f07002",
+    "region": 25584,
+    "x": 1307.19104,
+    "y": 595.0,
+    "z": 1173.334717,
+    "rotation": 0.0,
+    "name": "STRUCTURE_POS_DESERT_SAFEZONE_12"
+  },
+  {
+    "objectId": "0x63f05001",
+    "region": 25584,
+    "x": 1480.233887,
+    "y": 502.788147,
+    "z": 766.203308,
+    "rotation": 0.0,
+    "name": "STRUCTURE_POS_DESERT_SAFEZONE_13"
+  },
+  {
+    "objectId": "0x63f05401",
+    "region": 25584,
+    "x": 1788.347656,
+    "y": 503.703705,
+    "z": 765.962646,
+    "rotation": 0.0,
+    "name": "STRUCTURE_POS_DESERT_SAFEZONE_14"
+  },
+  {
+    "objectId": "0x63f03401",
+    "region": 25584,
+    "x": 1789.577026,
+    "y": 504.295227,
+    "z": 443.187622,
+    "rotation": 0.0,
+    "name": "STRUCTURE_POS_DESERT_SAFEZONE_15"
+  },
+  {
+    "objectId": "0x63f03002",
+    "region": 25584,
+    "x": 1479.344727,
+    "y": 503.691895,
+    "z": 442.825073,
+    "rotation": 0.0,
+    "name": "STRUCTURE_POS_DESERT_SAFEZONE_16"
+  },
+  {
+    "objectId": "0x63f14401",
+    "region": 25585,
+    "x": 351.385193,
+    "y": 595.0,
+    "z": 777.075806,
+    "rotation": 1.570795,
+    "name": "STRUCTURE_POS_DESERT_SAFEZONE_17"
+  },
+  {
+    "objectId": "0x63f02c04",
+    "region": 25584,
+    "x": 1009.001709,
+    "y": 595.0,
+    "z": 446.083069,
+    "rotation": 0.0,
+    "name": "STRUCTURE_POS_DESERT_SAFEZONE_18"
+  },
+  {
+    "objectId": "0xffff0045",
+    "region": 32777,
+    "x": 619.768372,
+    "y": 0.01735,
+    "z": -101.994202,
+    "rotation": -1.570796,
+    "name": "STRUCTURE_POS_EVENT_GATE_BLUE"
+  },
+  {
+    "objectId": "0xffff0046",
+    "region": 32777,
+    "x": 1299.850098,
+    "y": -1e-06,
+    "z": -102.541115,
+    "rotation": 0.0,
+    "name": "STRUCTURE_POS_EVENT_GATE_RED"
+  },
+  {
+    "objectId": "0x3b46b401",
+    "region": 15174,
+    "x": 1661.409302,
+    "y": 242.826447,
+    "z": 1879.074097,
+    "rotation": 0.0,
+    "name": "STRUCTURE_POS_HT_DEFENSIVE_07"
+  },
+  {
+    "objectId": "0x3c466801",
+    "region": 15430,
+    "x": 682.670593,
+    "y": 241.998535,
+    "z": 1037.755371,
+    "rotation": 0.0,
+    "name": "STRUCTURE_POS_HT_DEFENSIVE_08"
+  },
+  {
+    "objectId": "0x3f460c03",
+    "region": 16198,
+    "x": 1140.441895,
+    "y": 13.091826,
+    "z": 54.133667,
+    "rotation": 1.570796,
+    "name": "STRUCTURE_POS_HT_DEFENSIVE_12"
+  },
+  {
+    "objectId": "0x40464803",
+    "region": 16454,
+    "x": 834.814026,
+    "y": 303.992218,
+    "z": 739.624878,
+    "rotation": 0.0,
+    "name": "STRUCTURE_POS_HT_DEFENSIVE_14"
+  },
+  {
+    "objectId": "0x40465001",
+    "region": 16454,
+    "x": 1449.278564,
+    "y": 303.057129,
+    "z": 738.194275,
+    "rotation": 0.0,
+    "name": "STRUCTURE_POS_HT_DEFENSIVE_15"
+  },
+  {
+    "objectId": "0x3f450c01",
+    "region": 16197,
+    "x": 1067.784668,
+    "y": 13.890761,
+    "z": 54.806404,
+    "rotation": 0.0,
+    "name": "STRUCTURE_POS_HT_GUARD_TOWER_02"
+  },
+  {
+    "objectId": "0x3f470c01",
+    "region": 16199,
+    "x": 1209.794067,
+    "y": 13.578966,
+    "z": 52.768372,
+    "rotation": 0.0,
+    "name": "STRUCTURE_POS_HT_GUARD_TOWER_03"
+  },
+  {
+    "objectId": "0x3a441002",
+    "region": 14916,
+    "x": 1288.956055,
+    "y": -81.612602,
+    "z": 122.115356,
+    "rotation": 4.712392,
+    "name": "STRUCTURE_POS_HT_HEADQUARTERS_01"
+  },
+  {
+    "objectId": "0x3945a401",
+    "region": 14661,
+    "x": 478.317596,
+    "y": -71.379875,
+    "z": 1674.688232,
+    "rotation": 4.70755,
+    "name": "STRUCTURE_POS_HT_HEADQUARTERS_02"
+  },
+  {
+    "objectId": "0x3a451001",
+    "region": 14917,
+    "x": 1436.621704,
+    "y": -46.044636,
+    "z": 131.888428,
+    "rotation": 4.723468,
+    "name": "STRUCTURE_POS_HT_HEADQUARTERS_03"
+  },
+  {
+    "objectId": "0x3946a402",
+    "region": 14662,
+    "x": 468.295685,
+    "y": -31.402565,
+    "z": 1668.66394,
+    "rotation": 4.707553,
+    "name": "STRUCTURE_POS_HT_HEADQUARTERS_04"
+  },
+  {
+    "objectId": "0x3a461002",
+    "region": 14918,
+    "x": 1438.796753,
+    "y": 15.575444,
+    "z": 147.823975,
+    "rotation": 4.707551,
+    "name": "STRUCTURE_POS_HT_HEADQUARTERS_05"
+  },
+  {
+    "objectId": "0x3947a402",
+    "region": 14663,
+    "x": 477.113495,
+    "y": 46.231083,
+    "z": 1664.922363,
+    "rotation": 4.707551,
+    "name": "STRUCTURE_POS_HT_HEADQUARTERS_06"
+  },
+  {
+    "objectId": "0x3a471001",
+    "region": 14919,
+    "x": 1432.105103,
+    "y": 66.474968,
+    "z": 161.665039,
+    "rotation": 4.707551,
+    "name": "STRUCTURE_POS_HT_HEADQUARTERS_07"
+  },
+  {
+    "objectId": "0x3948a401",
+    "region": 14664,
+    "x": 498.901367,
+    "y": 37.815449,
+    "z": 1665.689575,
+    "rotation": 4.723469,
+    "name": "STRUCTURE_POS_HT_HEADQUARTERS_08"
+  },
+  {
+    "objectId": "0x45450c03",
+    "region": 17733,
+    "x": 1027.924561,
+    "y": 30.265917,
+    "z": 312.168488,
+    "rotation": 0.0,
+    "name": "STRUCTURE_POS_JA_BARRICADE_01"
+  },
+  {
+    "objectId": "0x45490803",
+    "region": 17737,
+    "x": 902.473572,
+    "y": 29.882086,
+    "z": 312.078918,
+    "rotation": 0.0,
+    "name": "STRUCTURE_POS_JA_BARRICADE_02"
+  },
+  {
+    "objectId": "0x45466803",
+    "region": 17734,
+    "x": 949.582397,
+    "y": 40.0,
+    "z": 970.065063,
+    "rotation": -1.570796,
+    "name": "STRUCTURE_POS_JA_BARRICADE_03"
+  },
+  {
+    "objectId": "0x45466c02",
+    "region": 17734,
+    "x": 1065.131348,
+    "y": -0.240942,
+    "z": 970.84613,
+    "rotation": 1.570796,
+    "name": "STRUCTURE_POS_JA_BARRICADE_04"
+  },
+  {
+    "objectId": "0x45484802",
+    "region": 17736,
+    "x": 855.366882,
+    "y": -3.1e-05,
+    "z": 953.747192,
+    "rotation": 1.570796,
+    "name": "STRUCTURE_POS_JA_BARRICADE_05"
+  },
+  {
+    "objectId": "0x45484c03",
+    "region": 17736,
+    "x": 971.229736,
+    "y": 40.0,
+    "z": 953.567078,
+    "rotation": 1.570796,
+    "name": "STRUCTURE_POS_JA_BARRICADE_06"
+  },
+  {
+    "objectId": "0x46470402",
+    "region": 17991,
+    "x": 482.306488,
+    "y": 40.07225,
+    "z": 220.306717,
+    "rotation": -1.570796,
+    "name": "STRUCTURE_POS_JA_BARRICADE_07"
+  },
+  {
+    "objectId": "0x46471001",
+    "region": 17991,
+    "x": 1445.484985,
+    "y": 40.010536,
+    "z": 219.857437,
+    "rotation": -1.570796,
+    "name": "STRUCTURE_POS_JA_BARRICADE_08"
+  },
+  {
+    "objectId": "0x46472804",
+    "region": 17991,
+    "x": 956.631714,
+    "y": 39.805237,
+    "z": 409.434387,
+    "rotation": 0.0,
+    "name": "STRUCTURE_POS_JA_BARRICADE_09"
+  },
+  {
+    "objectId": "0x46472802",
+    "region": 17991,
+    "x": 956.73468,
+    "y": 0.003836,
+    "z": 524.914978,
+    "rotation": -3.141593,
+    "name": "STRUCTURE_POS_JA_BARRICADE_10"
+  },
+  {
+    "objectId": "0x46460c02",
+    "region": 17990,
+    "x": 1136.867554,
+    "y": 0.021062,
+    "z": 281.34082,
+    "rotation": 0.0,
+    "name": "STRUCTURE_POS_JA_BARRICADE_11"
+  },
+  {
+    "objectId": "0x46463002",
+    "region": 17990,
+    "x": 1284.288818,
+    "y": 1.100119,
+    "z": 440.678802,
+    "rotation": 1.570796,
+    "name": "STRUCTURE_POS_JA_BARRICADE_12"
+  },
+  {
+    "objectId": "0x46482403",
+    "region": 17992,
+    "x": 528.586548,
+    "y": -0.707617,
+    "z": 412.671509,
+    "rotation": -1.570796,
+    "name": "STRUCTURE_POS_JA_BARRICADE_13"
+  },
+  {
+    "objectId": "0x46480802",
+    "region": 17992,
+    "x": 736.383362,
+    "y": -0.73667,
+    "z": 220.495331,
+    "rotation": 0.0,
+    "name": "STRUCTURE_POS_JA_BARRICADE_14"
+  },
+  {
+    "objectId": "0x46472001",
+    "region": 17991,
+    "x": 205.125214,
+    "y": 39.950539,
+    "z": 632.043518,
+    "rotation": 0.0,
+    "name": "STRUCTURE_POS_JA_BARRICADE_15"
+  },
+  {
+    "objectId": "0x46475402",
+    "region": 17991,
+    "x": 1716.009766,
+    "y": 40.067165,
+    "z": 641.275818,
+    "rotation": -3.141593,
+    "name": "STRUCTURE_POS_JA_BARRICADE_16"
+  },
+  {
+    "objectId": "0x46467402",
+    "region": 17990,
+    "x": 1891.959595,
+    "y": 39.140785,
+    "z": 1051.259521,
+    "rotation": 1.561123,
+    "name": "STRUCTURE_POS_JA_BARRICADE_17"
+  },
+  {
+    "objectId": "0x46486003",
+    "region": 17992,
+    "x": 34.972584,
+    "y": 39.236877,
+    "z": 1050.383667,
+    "rotation": 1.570796,
+    "name": "STRUCTURE_POS_JA_BARRICADE_18"
+  },
+  {
+    "objectId": "0x45464802",
+    "region": 17734,
+    "x": 828.973022,
+    "y": 39.596493,
+    "z": 748.460693,
+    "rotation": 0.0,
+    "name": "STRUCTURE_POS_JA_DEFENSIVE_07"
+  },
+  {
+    "objectId": "0x45466802",
+    "region": 17734,
+    "x": 828.200867,
+    "y": 40.0,
+    "z": 1190.685425,
+    "rotation": 0.0,
+    "name": "STRUCTURE_POS_JA_DEFENSIVE_08"
+  },
+  {
+    "objectId": "0x45484c02",
+    "region": 17736,
+    "x": 1066.547241,
+    "y": 40.0,
+    "z": 728.41748,
+    "rotation": -3.141593,
+    "name": "STRUCTURE_POS_JA_DEFENSIVE_09"
+  },
+  {
+    "objectId": "0x45486c01",
+    "region": 17736,
+    "x": 1068.281494,
+    "y": 40.0,
+    "z": 1170.203979,
+    "rotation": -3.141593,
+    "name": "STRUCTURE_POS_JA_DEFENSIVE_10"
+  },
+  {
+    "objectId": "0x45476402",
+    "region": 17735,
+    "x": 475.67157,
+    "y": -3.1e-05,
+    "z": 1098.050781,
+    "rotation": 0.0,
+    "name": "STRUCTURE_POS_JA_DEFENSIVE_11"
+  },
+  {
+    "objectId": "0x45476c02",
+    "region": 17735,
+    "x": 1107.789673,
+    "y": 0.0,
+    "z": 1096.459473,
+    "rotation": 0.0,
+    "name": "STRUCTURE_POS_JA_DEFENSIVE_12"
+  },
+  {
+    "objectId": "0x46462802",
+    "region": 17990,
+    "x": 829.160522,
+    "y": 40.0,
+    "z": 486.392426,
+    "rotation": 0.0,
+    "name": "STRUCTURE_POS_JA_DEFENSIVE_13"
+  },
+  {
+    "objectId": "0x46464c02",
+    "region": 17990,
+    "x": 1130.868652,
+    "y": 40.0,
+    "z": 751.74646,
+    "rotation": 0.0,
+    "name": "STRUCTURE_POS_JA_DEFENSIVE_14"
+  },
+  {
+    "objectId": "0x46482c01",
+    "region": 17992,
+    "x": 1100.651611,
+    "y": 38.835167,
+    "z": 501.13562,
+    "rotation": -3.141593,
+    "name": "STRUCTURE_POS_JA_DEFENSIVE_15"
+  },
+  {
+    "objectId": "0x46484802",
+    "region": 17992,
+    "x": 726.281189,
+    "y": 38.81876,
+    "z": 749.376343,
+    "rotation": 0.0,
+    "name": "STRUCTURE_POS_JA_DEFENSIVE_16"
+  },
+  {
+    "objectId": "0x46474c01",
+    "region": 17991,
+    "x": 1073.64624,
+    "y": -0.638105,
+    "z": 831.450806,
+    "rotation": 0.0,
+    "name": "STRUCTURE_POS_JA_DEFENSIVE_18"
+  },
+  {
+    "objectId": "0x46476802",
+    "region": 17991,
+    "x": 849.182312,
+    "y": 3.047038,
+    "z": 1065.278442,
+    "rotation": 0.0,
+    "name": "STRUCTURE_POS_JA_FORT_STONE_01"
+  },
+  {
+    "objectId": "0x4447ac01",
+    "region": 17479,
+    "x": 961.648376,
+    "y": -1.5e-05,
+    "z": 1916.038208,
+    "rotation": 0.0,
+    "name": "STRUCTURE_POS_JA_GATE_01"
+  },
+  {
+    "objectId": "0x46451402",
+    "region": 17989,
+    "x": 1806.299927,
+    "y": 30.203232,
+    "z": 21.325138,
+    "rotation": -1.570796,
+    "name": "STRUCTURE_POS_JA_GATE_02"
+  },
+  {
+    "objectId": "0x46490001",
+    "region": 17993,
+    "x": 113.983292,
+    "y": 30.211273,
+    "z": 20.754601,
+    "rotation": 1.570796,
+    "name": "STRUCTURE_POS_JA_GATE_03"
+  },
+  {
+    "objectId": "0x45476802",
+    "region": 17735,
+    "x": 798.100891,
+    "y": -3.1e-05,
+    "z": 1089.135864,
+    "rotation": 0.0,
+    "name": "STRUCTURE_POS_JA_GUARD_TOWER_01"
+  },
+  {
+    "objectId": "0x46462c01",
+    "region": 17990,
+    "x": 1159.895996,
+    "y": 0.160588,
+    "z": 431.171539,
+    "rotation": 0.0,
+    "name": "STRUCTURE_POS_JA_GUARD_TOWER_02"
+  },
+  {
+    "objectId": "0x46482801",
+    "region": 17992,
+    "x": 724.60321,
+    "y": -3.1e-05,
+    "z": 395.931335,
+    "rotation": 0.0,
+    "name": "STRUCTURE_POS_JA_GUARD_TOWER_03"
+  },
+  {
+    "objectId": "0x43458801",
+    "region": 17221,
+    "x": 777.856873,
+    "y": 41.353226,
+    "z": 1442.737427,
+    "rotation": 4.702722,
+    "name": "STRUCTURE_POS_JA_HEADQUARTERS_01"
+  },
+  {
+    "objectId": "0x43457001",
+    "region": 17221,
+    "x": 1435.620972,
+    "y": 45.054443,
+    "z": 1150.081909,
+    "rotation": 4.70272,
+    "name": "STRUCTURE_POS_JA_HEADQUARTERS_02"
+  },
+  {
+    "objectId": "0x43468401",
+    "region": 17222,
+    "x": 466.976685,
+    "y": 30.703098,
+    "z": 1437.362915,
+    "rotation": 4.702723,
+    "name": "STRUCTURE_POS_JA_HEADQUARTERS_03"
+  },
+  {
+    "objectId": "0x43467002",
+    "region": 17222,
+    "x": 1424.002808,
+    "y": -55.010952,
+    "z": 1100.37915,
+    "rotation": 4.702719,
+    "name": "STRUCTURE_POS_JA_HEADQUARTERS_04"
+  },
+  {
+    "objectId": "0x43478402",
+    "region": 17223,
+    "x": 469.988281,
+    "y": -51.291229,
+    "z": 1446.104492,
+    "rotation": 4.702714,
+    "name": "STRUCTURE_POS_JA_HEADQUARTERS_05"
+  },
+  {
+    "objectId": "0x43475001",
+    "region": 17223,
+    "x": 1441.001343,
+    "y": -49.669342,
+    "z": 798.035034,
+    "rotation": 4.702717,
+    "name": "STRUCTURE_POS_JA_HEADQUARTERS_06"
+  },
+  {
+    "objectId": "0x43488402",
+    "region": 17224,
+    "x": 505.580658,
+    "y": 10.947006,
+    "z": 1450.15625,
+    "rotation": 4.702718,
+    "name": "STRUCTURE_POS_JA_HEADQUARTERS_07"
+  },
+  {
+    "objectId": "0x43487002",
+    "region": 17224,
+    "x": 1429.299927,
+    "y": 10.173597,
+    "z": 1109.795898,
+    "rotation": 4.702718,
+    "name": "STRUCTURE_POS_JA_HEADQUARTERS_08"
+  },
+  {
+    "objectId": "0x43498406",
+    "region": 17225,
+    "x": 481.182526,
+    "y": 8.959726,
+    "z": 1548.254272,
+    "rotation": 4.70272,
+    "name": "STRUCTURE_POS_JA_HEADQUARTERS_09"
+  },
+  {
+    "objectId": "0x43497002",
+    "region": 17225,
+    "x": 1492.853882,
+    "y": 10.381498,
+    "z": 1058.738037,
+    "rotation": 4.702714,
+    "name": "STRUCTURE_POS_JA_HEADQUARTERS_10"
+  },
+  {
+    "objectId": "0x63f54c03",
+    "region": 25589,
+    "x": 1040.460815,
+    "y": 56.321838,
+    "z": 880.276978,
+    "rotation": 0.0,
+    "name": "STRUCTURE_POS_PALACE_SAFEZONE_01"
+  },
+  {
+    "objectId": "0x63f55003",
+    "region": 25589,
+    "x": 1360.818115,
+    "y": 56.321899,
+    "z": 879.908508,
+    "rotation": 0.0,
+    "name": "STRUCTURE_POS_PALACE_SAFEZONE_02"
+  },
+  {
+    "objectId": "0x63f55403",
+    "region": 25589,
+    "x": 1680.88501,
+    "y": 56.321899,
+    "z": 879.914856,
+    "rotation": 0.0,
+    "name": "STRUCTURE_POS_PALACE_SAFEZONE_03"
+  },
+  {
+    "objectId": "0x63f53401",
+    "region": 25589,
+    "x": 1681.149536,
+    "y": 56.321899,
+    "z": 560.481079,
+    "rotation": 0.0,
+    "name": "STRUCTURE_POS_PALACE_SAFEZONE_04"
+  },
+  {
+    "objectId": "0x63f51403",
+    "region": 25589,
+    "x": 1681.181519,
+    "y": 56.321899,
+    "z": 240.384064,
+    "rotation": 0.0,
+    "name": "STRUCTURE_POS_PALACE_SAFEZONE_05"
+  },
+  {
+    "objectId": "0x63f51003",
+    "region": 25589,
+    "x": 1360.936523,
+    "y": 56.321838,
+    "z": 240.002609,
+    "rotation": 0.0,
+    "name": "STRUCTURE_POS_PALACE_SAFEZONE_06"
+  },
+  {
+    "objectId": "0x63f50c01",
+    "region": 25589,
+    "x": 1041.040039,
+    "y": 56.321838,
+    "z": 240.142975,
+    "rotation": 0.0,
+    "name": "STRUCTURE_POS_PALACE_SAFEZONE_07"
+  },
+  {
+    "objectId": "0x63f52c03",
+    "region": 25589,
+    "x": 1041.080933,
+    "y": 56.321838,
+    "z": 560.503174,
+    "rotation": 0.0,
+    "name": "STRUCTURE_POS_PALACE_SAFEZONE_08"
+  },
+  {
+    "objectId": "0x63f64003",
+    "region": 25590,
+    "x": 241.254471,
+    "y": 56.322815,
+    "z": 879.959656,
+    "rotation": 0.0,
+    "name": "STRUCTURE_POS_PALACE_SAFEZONE_09"
+  },
+  {
+    "objectId": "0x63f64403",
+    "region": 25590,
+    "x": 561.0849,
+    "y": 56.32196,
+    "z": 880.057739,
+    "rotation": 0.0,
+    "name": "STRUCTURE_POS_PALACE_SAFEZONE_10"
+  },
+  {
+    "objectId": "0x63f64803",
+    "region": 25590,
+    "x": 881.142029,
+    "y": 56.32196,
+    "z": 880.257935,
+    "rotation": 0.0,
+    "name": "STRUCTURE_POS_PALACE_SAFEZONE_11"
+  },
+  {
+    "objectId": "0x63f62801",
+    "region": 25590,
+    "x": 881.048706,
+    "y": 56.321899,
+    "z": 560.450195,
+    "rotation": 0.0,
+    "name": "STRUCTURE_POS_PALACE_SAFEZONE_12"
+  },
+  {
+    "objectId": "0x63f60801",
+    "region": 25590,
+    "x": 881.301575,
+    "y": 56.321838,
+    "z": 240.478729,
+    "rotation": 0.0,
+    "name": "STRUCTURE_POS_PALACE_SAFEZONE_13"
+  },
+  {
+    "objectId": "0x63f60404",
+    "region": 25590,
+    "x": 560.892761,
+    "y": 56.321899,
+    "z": 240.424606,
+    "rotation": 0.0,
+    "name": "STRUCTURE_POS_PALACE_SAFEZONE_14"
+  },
+  {
+    "objectId": "0x63f60001",
+    "region": 25590,
+    "x": 241.001114,
+    "y": 56.321899,
+    "z": 240.124222,
+    "rotation": 0.0,
+    "name": "STRUCTURE_POS_PALACE_SAFEZONE_15"
+  },
+  {
+    "objectId": "0x63f62002",
+    "region": 25590,
+    "x": 241.15947,
+    "y": 56.322693,
+    "z": 560.326965,
+    "rotation": 0.0,
+    "name": "STRUCTURE_POS_PALACE_SAFEZONE_16"
+  },
+  {
+    "objectId": "0x62f5ac04",
+    "region": 25333,
+    "x": 1041.00061,
+    "y": 56.321838,
+    "z": 1680.213379,
+    "rotation": 0.0,
+    "name": "STRUCTURE_POS_PALACE_SAFEZONE_17"
+  },
+  {
+    "objectId": "0x62f5b003",
+    "region": 25333,
+    "x": 1361.087524,
+    "y": 56.321838,
+    "z": 1679.712891,
+    "rotation": 0.0,
+    "name": "STRUCTURE_POS_PALACE_SAFEZONE_18"
+  },
+  {
+    "objectId": "0x62f5b402",
+    "region": 25333,
+    "x": 1681.254517,
+    "y": 56.321838,
+    "z": 1680.234131,
+    "rotation": 0.0,
+    "name": "STRUCTURE_POS_PALACE_SAFEZONE_19"
+  },
+  {
+    "objectId": "0x62f59402",
+    "region": 25333,
+    "x": 1681.085449,
+    "y": 56.321777,
+    "z": 1360.364502,
+    "rotation": 0.0,
+    "name": "STRUCTURE_POS_PALACE_SAFEZONE_20"
+  },
+  {
+    "objectId": "0x62f57401",
+    "region": 25333,
+    "x": 1680.852417,
+    "y": 56.321777,
+    "z": 1040.389648,
+    "rotation": 0.0,
+    "name": "STRUCTURE_POS_PALACE_SAFEZONE_21"
+  },
+  {
+    "objectId": "0x62f57002",
+    "region": 25333,
+    "x": 1361.046021,
+    "y": 56.321777,
+    "z": 1040.149292,
+    "rotation": 0.0,
+    "name": "STRUCTURE_POS_PALACE_SAFEZONE_22"
+  },
+  {
+    "objectId": "0x62f56c02",
+    "region": 25333,
+    "x": 1041.137817,
+    "y": 56.321838,
+    "z": 1039.964844,
+    "rotation": 0.0,
+    "name": "STRUCTURE_POS_PALACE_SAFEZONE_23"
+  },
+  {
+    "objectId": "0x62f58c03",
+    "region": 25333,
+    "x": 1041.143311,
+    "y": 56.321838,
+    "z": 1360.36084,
+    "rotation": 0.0,
+    "name": "STRUCTURE_POS_PALACE_SAFEZONE_24"
+  },
+  {
+    "objectId": "0x62f6a003",
+    "region": 25334,
+    "x": 241.163528,
+    "y": 56.321838,
+    "z": 1680.360596,
+    "rotation": 0.0,
+    "name": "STRUCTURE_POS_PALACE_SAFEZONE_25"
+  },
+  {
+    "objectId": "0x62f6a403",
+    "region": 25334,
+    "x": 560.981445,
+    "y": 56.321838,
+    "z": 1680.182373,
+    "rotation": 0.0,
+    "name": "STRUCTURE_POS_PALACE_SAFEZONE_26"
+  },
+  {
+    "objectId": "0x62f6a802",
+    "region": 25334,
+    "x": 881.191772,
+    "y": 56.321838,
+    "z": 1680.16333,
+    "rotation": 0.0,
+    "name": "STRUCTURE_POS_PALACE_SAFEZONE_27"
+  },
+  {
+    "objectId": "0x62f68803",
+    "region": 25334,
+    "x": 881.024292,
+    "y": 56.321838,
+    "z": 1360.437744,
+    "rotation": 0.0,
+    "name": "STRUCTURE_POS_PALACE_SAFEZONE_28"
+  },
+  {
+    "objectId": "0x62f66802",
+    "region": 25334,
+    "x": 881.141235,
+    "y": 56.32135,
+    "z": 1039.871948,
+    "rotation": 0.0,
+    "name": "STRUCTURE_POS_PALACE_SAFEZONE_29"
+  },
+  {
+    "objectId": "0x62f66403",
+    "region": 25334,
+    "x": 560.940491,
+    "y": 56.321472,
+    "z": 1040.519165,
+    "rotation": 0.0,
+    "name": "STRUCTURE_POS_PALACE_SAFEZONE_30"
+  },
+  {
+    "objectId": "0x62f66001",
+    "region": 25334,
+    "x": 241.01236,
+    "y": 56.321838,
+    "z": 1040.241821,
+    "rotation": 0.0,
+    "name": "STRUCTURE_POS_PALACE_SAFEZONE_31"
+  },
+  {
+    "objectId": "0x62f68004",
+    "region": 25334,
+    "x": 241.049515,
+    "y": 56.321838,
+    "z": 1360.038574,
+    "rotation": 0.0,
+    "name": "STRUCTURE_POS_PALACE_SAFEZONE_32"
+  },
+  {
+    "objectId": "0x63f62402",
+    "region": 25590,
+    "x": 480.887939,
+    "y": 56.321838,
+    "z": 480.532806,
+    "rotation": 0.0,
+    "name": "STRUCTURE_POS_PALACE_SAFEZONE_33"
+  },
+  {
+    "objectId": "0x62f68402",
+    "region": 25334,
+    "x": 480.768372,
+    "y": 56.321899,
+    "z": 1440.621582,
+    "rotation": 0.0,
+    "name": "STRUCTURE_POS_PALACE_SAFEZONE_34"
+  },
+  {
+    "objectId": "0x62f59003",
+    "region": 25333,
+    "x": 1441.222168,
+    "y": 56.321777,
+    "z": 1440.413818,
+    "rotation": 0.0,
+    "name": "STRUCTURE_POS_PALACE_SAFEZONE_35"
+  },
+  {
+    "objectId": "0x63f53004",
+    "region": 25589,
+    "x": 1440.813599,
+    "y": 56.321899,
+    "z": 480.193939,
+    "rotation": 0.0,
+    "name": "STRUCTURE_POS_PALACE_SAFEZONE_36"
+  }
+]
